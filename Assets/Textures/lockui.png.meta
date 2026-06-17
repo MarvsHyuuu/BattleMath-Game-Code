@@ -1,0 +1,945 @@
+fileFormatVersion: 2
+guid: 322dcdd704d21cd48aca454188f2a8b6
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Windows Store Apps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: lockui_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2395.8333
+        width: 391.16666
+        height: 479.16666
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2793929be90baf741aabda100a6fa937
+      internalID: 117186177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lockui_1
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 2395.8333
+        width: 391.16666
+        height: 479.16666
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cc7bcb4f884d6640acefd8d4c3339d7
+      internalID: 1944862958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lockui_2
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 2395.8333
+        width: 391.16666
+        height: 479.16666
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc52f3a909026094393b6587ced707e2
+      internalID: 1103047468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lockui_3
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 2395.8333
+        width: 391.16666
+        height: 479.16666
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1460c6274b1edf47b3103cbece6a2c6
+      internalID: 550639251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lockui_4
+      rect:
+        serializedVersion: 2
+        x: 1564
+        y: 2395.8333
+        width: 391.16666
+        height: 479.16666
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93d6ff667da81814f8416b86e5525465
+      internalID: -843064289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lockui_5
+      rect:
+        serializedVersion: 2
+        x: 1955
+        y: 2395.8333
+        width: 391.16666
+        height: 479.16666
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3403f70888b2f22479dadd980497aeee
+      internalID: -1477635740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lockui_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1916.8334
+        width: 391.16666
+        height: 479.16666
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 487ca3e8d7474f748bf59496a4710d77
+      internalID: 2133968483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lockui_7
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1917
+        width: 654
+        height: 844
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 664755a501173694c8d57f1c0169c459
+      internalID: -830865486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lockui_8
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 1917
+        width: 776
+        height: 888
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45924f97e32f96a48ac400a31de43ac7
+      internalID: -467921405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lockui_9
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 1916.8334
+        width: 391.16666
+        height: 479.16666
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dd28e9f241e2ef408725207e8f38028
+      internalID: 869930994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lockui_10
+      rect:
+        serializedVersion: 2
+        x: 1564
+        y: 1917
+        width: 662
+        height: 891
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c01428215396ce459758301c45df0fd
+      internalID: 1006535907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lockui_11
+      rect:
+        serializedVersion: 2
+        x: 1955
+        y: 1916.8334
+        width: 391.16666
+        height: 479.16666
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f972a26db8b8a9d4092e6719ba651b4d
+      internalID: -643013853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lockui_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1437.8334
+        width: 391.16666
+        height: 479.16666
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e742a3cac29f5be4a9e680d53121d640
+      internalID: -634280853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lockui_13
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 1437.8334
+        width: 391.16666
+        height: 479.16666
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9431799dba0405c46b42b2873d5c604c
+      internalID: 2008010787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lockui_14
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 1437.8334
+        width: 391.16666
+        height: 479.16666
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef512329d88fa2345b253769fd3a6adf
+      internalID: -1533323443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lockui_15
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 1437.8334
+        width: 391.16666
+        height: 479.16666
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f019dad397dbee40866317ec4902fcd
+      internalID: 1888245391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lockui_16
+      rect:
+        serializedVersion: 2
+        x: 1564
+        y: 1437.8334
+        width: 391.16666
+        height: 479.16666
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac74afd42f9b45c4db1fd9b6183ab3c0
+      internalID: 618011880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lockui_17
+      rect:
+        serializedVersion: 2
+        x: 1955
+        y: 1437.8334
+        width: 391.16666
+        height: 479.16666
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec4ec016486df5b4e887c9fe9a650841
+      internalID: -1475987107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lockui_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 958.8334
+        width: 391.16666
+        height: 479.16666
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d7a248780fc955498b8dbbd8c4a94fb
+      internalID: 1084146234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lockui_19
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 959
+        width: 683
+        height: 973
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 289afaa68ec763b44b10d872ae89a817
+      internalID: 73312908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lockui_20
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 959
+        width: 754
+        height: 954
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab15edd6ab0c87b48ab43f8b58385b35
+      internalID: 1514387717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lockui_21
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 958.8334
+        width: 391.16666
+        height: 479.16666
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbff3f719b28739418a583e542145772
+      internalID: -1803688345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lockui_22
+      rect:
+        serializedVersion: 2
+        x: 1564
+        y: 958.8334
+        width: 391.16666
+        height: 479.16666
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2228fffae4bbf124fb97e984d8a3bb94
+      internalID: -1395554542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lockui_23
+      rect:
+        serializedVersion: 2
+        x: 1583
+        y: 971
+        width: 646
+        height: 917
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d64ce01a9467fc542ace2fd5d71d7edb
+      internalID: 517952775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lockui_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 479.83334
+        width: 391.16666
+        height: 479.16666
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60aa6cfb8cc34df409f526a3db3e0f01
+      internalID: 706843003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lockui_25
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 479.83334
+        width: 391.16666
+        height: 479.16666
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efddc1c0715e5434da36dd691a01ec4d
+      internalID: 1723309937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lockui_26
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 479.83334
+        width: 391.16666
+        height: 479.16666
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f929faf15cdce5942918d21ab29845db
+      internalID: -2063321481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lockui_27
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 479.83334
+        width: 391.16666
+        height: 479.16666
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9405ab01c5735bc4ca37b4418b0f4aa3
+      internalID: 1560953373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lockui_28
+      rect:
+        serializedVersion: 2
+        x: 1564
+        y: 479.83334
+        width: 391.16666
+        height: 479.16666
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76e270349b19d8e4093f3d7961db30ac
+      internalID: 690542356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lockui_29
+      rect:
+        serializedVersion: 2
+        x: 1955
+        y: 479.83334
+        width: 391.16666
+        height: 479.16666
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: caf5fa50acb889d44826c027d7ca70bf
+      internalID: 604149583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lockui_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0.8333435
+        width: 391.16666
+        height: 479.16666
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdadb96cab5611845b45726f21cff641
+      internalID: -1800745742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lockui_31
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 0.8333435
+        width: 391.16666
+        height: 479.16666
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f3bbaaffca7e5f41acfdbfd6aa2cf34
+      internalID: -1998666996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lockui_32
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 0.8333435
+        width: 391.16666
+        height: 479.16666
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7daaccec28b96b24aa141c4a0bd917bb
+      internalID: 1265351363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lockui_33
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 0.8333435
+        width: 391.16666
+        height: 479.16666
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a04608795cbe5b4a8ad8edf97caace8
+      internalID: 1748509577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lockui_34
+      rect:
+        serializedVersion: 2
+        x: 1564
+        y: 0.8333435
+        width: 391.16666
+        height: 479.16666
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2871456d2f182a4a8ff970daa71d310
+      internalID: -2005763994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lockui_35
+      rect:
+        serializedVersion: 2
+        x: 1955
+        y: 0.8333435
+        width: 391.16666
+        height: 479.16666
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1ff98855df92024fa42ff7877d479eb
+      internalID: 622956160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      lockui_0: 117186177
+      lockui_1: 1944862958
+      lockui_10: 1006535907
+      lockui_11: -643013853
+      lockui_12: -634280853
+      lockui_13: 2008010787
+      lockui_14: -1533323443
+      lockui_15: 1888245391
+      lockui_16: 618011880
+      lockui_17: -1475987107
+      lockui_18: 1084146234
+      lockui_19: 73312908
+      lockui_2: 1103047468
+      lockui_20: 1514387717
+      lockui_21: -1803688345
+      lockui_22: -1395554542
+      lockui_23: 517952775
+      lockui_24: 706843003
+      lockui_25: 1723309937
+      lockui_26: -2063321481
+      lockui_27: 1560953373
+      lockui_28: 690542356
+      lockui_29: 604149583
+      lockui_3: 550639251
+      lockui_30: -1800745742
+      lockui_31: -1998666996
+      lockui_32: 1265351363
+      lockui_33: 1748509577
+      lockui_34: -2005763994
+      lockui_35: 622956160
+      lockui_4: -843064289
+      lockui_5: -1477635740
+      lockui_6: 2133968483
+      lockui_7: -830865486
+      lockui_8: -467921405
+      lockui_9: 869930994
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,45 @@
+{
+  "lvl1_version": "1",
+  "lvl1": {
+    "0": {
+      "questionText": "The Morning Alarm: Your class starts at 7:30 AM. How do you write this time using the 24-hour clock?",
+      "correctAnswer": "07:30",
+      "options": ["07:30", "19:30", "7300", "17:30"]
+    },
+    "1": {
+      "questionText": "Movie Night: The movie starts at 20:15 on the 24-hour clock. What time is this using AM/PM?",
+      "correctAnswer": "8:15 PM",
+      "options": ["8:15 AM", "10:15 PM", "8:15 PM", "7:15 PM"]
+    },
+    "2": {
+      "questionText": "Late Lunch: You finished eating lunch at 1:45 PM. What is this time in 24-hour format?",
+      "correctAnswer": "13:45",
+      "options": ["01:45", "13:45", "11:45", "14:45"]
+    },
+    "3": {
+      "questionText": "Midnight Call: Your online class starts right at 00:00. What is this time in 12-hour format?",
+      "correctAnswer": "12:00 AM",
+      "options": ["12:00 PM", "12:00 AM", "11:59 PM", "1:00 AM"]
+    },
+    "4": {
+      "questionText": "Time Jump: If the time is 11:59 PM, what will the time be in two minutes?",
+      "correctAnswer": "12:01 AM",
+      "options": ["12:01 PM", "12:01 AM", "00:01", "1:01 AM"]
+    },
+    "5": {
+      "questionText": "The train leaves at 14:20. What is this in 12-hour format?",
+      "correctAnswer": "2:20 PM",
+      "options": ["2:20 PM", "4:20 AM", "12:20 PM", "12:20 AM"]
+    },
+    "6": {
+      "questionText": "It is 9:50 PM right now. What will the time be after 30 minutes?",
+      "correctAnswer": "10:20 PM",
+      "options": ["10:10 PM", "10:20 PM", "9:20 PM", "9:10 PM"]
+    },
+    "7": {
+      "questionText": "What is 6:45 PM in 24-hour format?",
+      "correctAnswer": "18:45",
+      "options": ["06:45", "16:45", "18:45", "19:45"]
+    }
+  }
+}

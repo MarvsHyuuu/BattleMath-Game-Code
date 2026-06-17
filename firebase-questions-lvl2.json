@@ -1,0 +1,45 @@
+{
+  "lvl2_version": "1",
+  "lvl2": {
+    "0": {
+      "questionText": "GMDAS Code 1: Solve: 10 - 2 x 3.",
+      "correctAnswer": "4",
+      "options": ["24", "4", "8", "1"]
+    },
+    "1": {
+      "questionText": "GMDAS Code 2: Solve: 15 / (3 + 2).",
+      "correctAnswer": "3",
+      "options": ["3", "5", "8", "25"]
+    },
+    "2": {
+      "questionText": "GMDAS Code 3: Solve: 4 x 5 - 20 / 4.",
+      "correctAnswer": "15",
+      "options": ["0", "1", "15", "16"]
+    },
+    "3": {
+      "questionText": "GMDAS Code 4: Solve: 7 + (10 - 5) x 2.",
+      "correctAnswer": "17",
+      "options": ["17", "24", "10", "12"]
+    },
+    "4": {
+      "questionText": "GMDAS Code 5: Solve: 20 / 5 x 2 + 1.",
+      "correctAnswer": "9",
+      "options": ["1", "9", "10", "12"]
+    },
+    "5": {
+      "questionText": "GMDAS Code 6: Solve: 18 ÷ 3 + 4 × 2",
+      "correctAnswer": "14",
+      "options": ["10", "14", "16", "12"]
+    },
+    "6": {
+      "questionText": "GMDAS Code 7: Solve: (25 − 5) ÷ 5",
+      "correctAnswer": "4",
+      "options": ["1", "4", "5", "2"]
+    },
+    "7": {
+      "questionText": "GMDAS Code 8: Solve: 30 ÷ (2 × 3)",
+      "correctAnswer": "5",
+      "options": ["5", "6", "10", "8"]
+    }
+  }
+}

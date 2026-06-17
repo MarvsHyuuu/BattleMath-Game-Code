@@ -1,0 +1,393 @@
+fileFormatVersion: 2
+guid: 436b73d1030e2044a9c9f9063607c2a7
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: set-of-medals-winner-cups-badges-and-stars-in-pixel-art-style-illustration-vector-removebg-preview_0
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 151
+        width: 108
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d390bf3237dd0884482db1121f1fa2da
+      internalID: 591436255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: set-of-medals-winner-cups-badges-and-stars-in-pixel-art-style-illustration-vector-removebg-preview_1
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 150
+        width: 107
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19b79f3ed8a1e3342adfed0d52ad5846
+      internalID: -1341157841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: set-of-medals-winner-cups-badges-and-stars-in-pixel-art-style-illustration-vector-removebg-preview_2
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 152
+        width: 108
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c45a79d61ff61e244bff8dba61f5e538
+      internalID: 293653967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: set-of-medals-winner-cups-badges-and-stars-in-pixel-art-style-illustration-vector-removebg-preview_3
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 162
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54390b14cf69b424d9acbb3a88c7aa8e
+      internalID: -616078980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: set-of-medals-winner-cups-badges-and-stars-in-pixel-art-style-illustration-vector-removebg-preview_4
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 164
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c673cad11a8efe4f9cb28718d444475
+      internalID: 1931192087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: set-of-medals-winner-cups-badges-and-stars-in-pixel-art-style-illustration-vector-removebg-preview_5
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 158
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 486fa9dd928e6704ea3eef7312cfd5a2
+      internalID: 823738186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: set-of-medals-winner-cups-badges-and-stars-in-pixel-art-style-illustration-vector-removebg-preview_7
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 20
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 809179f9d9ddad645ba396bb02123fde
+      internalID: 796595028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: set-of-medals-winner-cups-badges-and-stars-in-pixel-art-style-illustration-vector-removebg-preview_8
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 25
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70e13ce24a059db448461fc1eba914b3
+      internalID: -1792638411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: set-of-medals-winner-cups-badges-and-stars-in-pixel-art-style-illustration-vector-removebg-preview_9
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 25
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cacc3f21da517949b60d7eb3c352872
+      internalID: 1007194264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: set-of-medals-winner-cups-badges-and-stars-in-pixel-art-style-illustration-vector-removebg-preview_10
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 31
+        width: 132
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2b1a7944cbb3974482f651cc424b967
+      internalID: 1679653998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: set-of-medals-winner-cups-badges-and-stars-in-pixel-art-style-illustration-vector-removebg-preview_11
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 30
+        width: 132
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec5988c870a3d42479dd88a54e0f9d96
+      internalID: -855469242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: set-of-medals-winner-cups-badges-and-stars-in-pixel-art-style-illustration-vector-removebg-preview_13
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 28
+        width: 133
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1696627882270bc4da904621087dc507
+      internalID: 1167439932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      set-of-medals-winner-cups-badges-and-stars-in-pixel-art-style-illustration-vector-removebg-preview_0: 591436255
+      set-of-medals-winner-cups-badges-and-stars-in-pixel-art-style-illustration-vector-removebg-preview_1: -1341157841
+      set-of-medals-winner-cups-badges-and-stars-in-pixel-art-style-illustration-vector-removebg-preview_10: 1679653998
+      set-of-medals-winner-cups-badges-and-stars-in-pixel-art-style-illustration-vector-removebg-preview_11: -855469242
+      set-of-medals-winner-cups-badges-and-stars-in-pixel-art-style-illustration-vector-removebg-preview_12: -1681867655
+      set-of-medals-winner-cups-badges-and-stars-in-pixel-art-style-illustration-vector-removebg-preview_13: 1167439932
+      set-of-medals-winner-cups-badges-and-stars-in-pixel-art-style-illustration-vector-removebg-preview_2: 293653967
+      set-of-medals-winner-cups-badges-and-stars-in-pixel-art-style-illustration-vector-removebg-preview_3: -616078980
+      set-of-medals-winner-cups-badges-and-stars-in-pixel-art-style-illustration-vector-removebg-preview_4: 1931192087
+      set-of-medals-winner-cups-badges-and-stars-in-pixel-art-style-illustration-vector-removebg-preview_5: 823738186
+      set-of-medals-winner-cups-badges-and-stars-in-pixel-art-style-illustration-vector-removebg-preview_6: -1908554455
+      set-of-medals-winner-cups-badges-and-stars-in-pixel-art-style-illustration-vector-removebg-preview_7: 796595028
+      set-of-medals-winner-cups-badges-and-stars-in-pixel-art-style-illustration-vector-removebg-preview_8: -1792638411
+      set-of-medals-winner-cups-badges-and-stars-in-pixel-art-style-illustration-vector-removebg-preview_9: 1007194264
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

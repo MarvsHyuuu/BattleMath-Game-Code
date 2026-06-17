@@ -1,0 +1,340 @@
+================================================================================
+                    BATTLEMATH TEACHER ACCOUNT SYSTEM
+                        Complete Setup & Usage Guide
+================================================================================
+
+TABLE OF CONTENTS
+================================================================================
+1. System Overview
+2. Firebase Data Structure
+3. How to Generate Teacher Invite Codes
+4. Teacher Signup Flow
+5. Security Features
+6. Troubleshooting
+7. FAQ
+
+
+1. SYSTEM OVERVIEW
+================================================================================
+
+The Teacher Account System uses INVITE CODES to control who can create teacher
+accounts. This prevents students from creating unauthorized teacher accounts.
+
+KEY COMPONENTS:
+- TeacherCodeService.cs      → Manages codes in Firebase
+- CodeGeneratorUI.cs          → Editor tool to generate/manage codes
+- MainMenuAutoSetup.cs        → Auto-creates signup panel with teacher toggle
+- SignupUI.cs                 → Handles signup with code validation
+
+HOW IT WORKS:
+1. You (developer) generate invite codes using the CodeGeneratorUI
+2. You send codes to teachers via email
+3. Teachers use codes during signup to create teacher accounts
+4. Each code can only be used ONCE
+5. System tracks which teacher used which code
+
+
+2. FIREBASE DATA STRUCTURE
+================================================================================
+
+LOCATION: /teacherInviteCodes/
+
+FORMAT:
+{
+  "teacherInviteCodes": {
+    "TEACH-2025-ABC123": {
+      "code": "TEACH-2025-ABC123",
+      "isActive": true,
+      "createdAt": "2025-12-26T10:30:00.0000000",
+      "usedBy": "",
+      "usedAt": ""
+    },
+    "TEACH-2025-DEF456": {
+      "code": "TEACH-2025-DEF456",
+      "isActive": true,
+      "createdAt": "2025-12-26T10:35:00.0000000",
+      "usedBy": "",
+      "usedAt": ""
+    },
+    "TEACH-2025-GHI789": {
+      "code": "TEACH-2025-GHI789",
+      "isActive": true,
+      "createdAt": "2025-12-26T10:40:00.0000000",
+      "usedBy": "john_teacher",
+      "usedAt": "2025-12-26T11:00:00.0000000"
+    }
+  },
+  "users": {
+    "{userId}": {
+      "username": "john_smith",
+      "fullName": "John Smith",
+      "email": "john@school.edu",
+      "role": "teacher",
+      "createdAt": "2025-12-26T11:00:00.0000000"
+    },
+    "{userId}": {
+      "username": "student_user",
+      "fullName": "Student Name",
+      "email": "student@school.edu",
+      "role": "student",
+      "createdAt": "2025-12-26T10:15:00.0000000"
+    }
+  }
+}
+
+FIELD DEFINITIONS:
+- code        : The invite code (format: TEACH-YYYY-XXXXXX)
+- isActive    : true = can be used, false = deactivated
+- createdAt   : When code was generated
+- usedBy      : Empty string if unused, username if used
+- usedAt      : Empty string if unused, timestamp when used
+
+
+3. HOW TO GENERATE TEACHER INVITE CODES
+================================================================================
+
+STEP-BY-STEP:
+
+A. OPEN THE CODE GENERATOR
+   1. In Unity Editor, go to: Window > BattleMath > Teacher Code Generator
+   2. A window titled "Teacher Code Generator" opens
+
+B. GENERATE CODES
+   1. Click [Generate New Code] button
+   2. A new code appears in the "ACTIVE CODES" section
+   3. Status message shows: ✓ Created: TEACH-2025-XXXXX
+
+C. COPY CODES
+   1. Find the code you want to share in "ACTIVE CODES" list
+   2. Click [Copy] button next to it
+   3. Code is copied to clipboard
+   4. Paste into email/document and send to teachers
+
+D. MANAGE CODES
+   - [Refresh]     → Updates list from Firebase (auto-refreshes every 5 sec)
+   - [Copy]        → Copies code to clipboard
+   - [X]           → Deactivates code (can't be used after this)
+
+E. MONITOR USAGE
+   - "ACTIVE CODES" section shows unused codes
+   - "USED CODES" section shows codes that teachers have used
+   - Each used code shows which teacher used it
+
+
+4. TEACHER SIGNUP FLOW
+================================================================================
+
+WHAT TEACHERS SEE:
+
+Screen: Signup Panel
+┌─────────────────────────────────────────┐
+│         SIGNUP                          │
+│    Create your account                  │
+│                                         │
+│  Username:                              │
+│  [Enter username_________________]      │
+│                                         │
+│  Full Name:                             │
+│  [Enter full name________________]      │
+│                                         │
+│  Password:                              │
+│  [Enter password_________________]      │
+│                                         │
+│  Confirm Password:                      │
+│  [Confirm password______________]       │
+│                                         │
+│  Account Type:                          │
+│  [STUDENT]      [TEACHER]               │
+│                 ← Click TEACHER         │
+│                                         │
+│  Invite Code:   (NOW VISIBLE)           │
+│  [Enter invite code_____________]       │
+│                                         │
+│  [CREATE ACCOUNT]  [BACK]               │
+└─────────────────────────────────────────┘
+
+SIGNUP STEPS:
+1. Enter username (min 3 characters)
+2. Enter full name
+3. Enter password (min 4 characters)
+4. Confirm password (must match)
+5. Click [TEACHER] button
+6. Enter the invite code you received
+7. Click [CREATE ACCOUNT]
+
+VALIDATION:
+System checks:
+  ✓ Code exists in database
+  ✓ Code is active (not deactivated)
+  ✓ Code hasn't been used before
+  
+If invalid: ❌ Error message shows why
+If valid:   ✓ Account created as TEACHER
+
+
+5. SECURITY FEATURES
+================================================================================
+
+PROTECTION AGAINST:
+✓ Students creating teacher accounts
+  → Students see no teacher toggle/code field
+  
+✓ Using same code twice
+  → Once used, code is marked and cannot be reused
+  
+✓ Using deactivated codes
+  → Deactivated codes are rejected during signup
+  
+✓ Database tampering
+  → Firebase Rules validate all operations (set these up)
+  
+✓ Lost/expired codes
+  → Delete old codes from CodeGeneratorUI with [X] button
+
+
+RECOMMENDED: Set up Firebase Realtime Database Rules
+Location: Firebase Console > Database > Rules
+
+Rule Template:
+{
+  "rules": {
+    "teacherInviteCodes": {
+      ".read": false,
+      ".write": false,
+      "$code": {
+        ".read": "auth != null",
+        ".write": "auth != null"
+      }
+    },
+    "users": {
+      "$uid": {
+        ".read": "$uid === auth.uid || root.child('users').child(auth.uid).child('role').val() === 'admin'",
+        ".write": "$uid === auth.uid"
+      }
+    }
+  }
+}
+
+
+6. TROUBLESHOOTING
+================================================================================
+
+PROBLEM: CodeGeneratorUI window doesn't open
+SOLUTION:
+  1. Make sure TeacherCodeService.cs exists in Assets/
+  2. Try: Window > BattleMath > Teacher Code Generator
+  3. If still not showing: check Firebaseistrator initialization
+
+PROBLEM: Can't generate codes (button grayed out)
+SOLUTION:
+  1. Check Firebase is connected (see console for errors)
+  2. Make sure you're not already generating a code
+  3. Wait for "Loading codes..." to complete
+
+PROBLEM: Teacher sees error "Invalid code" during signup
+SOLUTIONS:
+  A. Check code is spelled correctly (case doesn't matter)
+  B. Check code is in "ACTIVE CODES" (not "USED CODES")
+  C. Make sure you didn't delete/deactivate it
+  D. Generate a NEW code and try again
+
+PROBLEM: Code appears used but teacher didn't use it
+SOLUTION:
+  This can happen if signup partially failed. Check:
+  1. Does the teacher account actually exist? (check Firebase users node)
+  2. If yes → delete that user and try new code
+  3. If no → mark code as unused in Firebase manually
+
+PROBLEM: Firebase connection errors
+SOLUTIONS:
+  1. Check internet connection
+  2. Verify Firebase project is initialized
+  3. Check Firebase Realtime Database is enabled
+  4. Check database rules aren't blocking operations
+
+CONSOLE LOGS TO WATCH:
+✓ "[TeacherCodeService] ✓ Code valid: TEACH-2025-ABC123"
+✓ "[TeacherCodeService] ✓ Code marked used: TEACH-2025-ABC123"
+✓ "[SignupUI] ✓ Signup successful!"
+
+❌ "[TeacherCodeService] ❌ Code not found"
+❌ "[TeacherCodeService] ❌ Code already used"
+❌ "[TeacherCodeService] ❌ Code has been deactivated"
+
+
+7. FAQ
+================================================================================
+
+Q: How many codes should I generate?
+A: Start with 5-10. Generate more as needed. Each teacher needs 1 code.
+
+Q: Can I use same code for multiple teachers?
+A: NO. Once a teacher uses a code, it's marked "used" and cannot be reused.
+
+Q: Can I delete a used code?
+A: You can deactivate it, but history is kept in Firebase for auditing.
+
+Q: What if I give out too many codes and run out?
+A: Generate more codes anytime using CodeGeneratorUI.
+
+Q: How do I know which teacher used which code?
+A: Check CodeGeneratorUI "USED CODES" section - it shows the username.
+
+Q: Can teachers change their account type later?
+A: Not yet - implement this in TeacherDashboardUI settings later.
+
+Q: What's the code format?
+A: TEACH-{YEAR}-{6 random characters}
+   Example: TEACH-2025-ABC123, TEACH-2025-XYZ789
+
+Q: Can I use custom codes instead of random ones?
+A: Not in current system. You can modify TeacherCodeService.GenerateNewCode()
+
+Q: How long are codes valid?
+A: Until you deactivate them. No expiration date.
+
+Q: Should I share codes via email or in person?
+A: Recommend email with instruction sheet. Never share all codes publicly.
+
+
+QUICK REFERENCE CHECKLIST
+================================================================================
+
+BEFORE LETTING TEACHERS SIGNUP:
+☐ Generated at least 5 invite codes
+☐ Sent codes to teachers via email
+☐ Verified Firebase Realtime Database is working
+☐ Tested signup flow with one code yourself
+
+DURING TEACHER SIGNUP:
+☐ Teacher enters code exactly as received
+☐ System validates code
+☐ Account created successfully
+☐ Check CodeGeneratorUI shows code as "used"
+
+AFTER TEACHER SIGNUP:
+☐ Teacher can login with their account
+☐ Teacher can access TeacherDashboard (implement later)
+☐ Teacher can manage students (implement later)
+
+
+CONTACT & SUPPORT
+================================================================================
+
+For bugs or issues:
+1. Check console logs for error messages
+2. Check Firebase Realtime Database has "teacherInviteCodes" node
+3. Verify all script files are in Assets/ folder
+4. Restart Unity Editor
+5. Clear Firebase cache if needed
+
+Files involved:
+- Assets/TeacherCodeService.cs
+- Assets/CodeGeneratorUI.cs
+- Assets/MainMenuAutoSetup.cs
+- Assets/SignupUI.cs
+- Assets/FirebaseAuthManager.cs
+
+================================================================================
+                        Last Updated: December 26, 2025
+================================================================================

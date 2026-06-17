@@ -1,0 +1,55 @@
+{
+  "lvl4_version": "1",
+  "lvl4": {
+    "0": {
+      "questionText": "Parallelogram Flag: A flag is shaped like a parallelogram. Its base is 15 cm and its height is 10 cm. What is the area? (Area = base x height)",
+      "correctAnswer": "150 sq cm",
+      "options": ["25 sq cm", "50 sq cm", "150 sq cm", "1500 sq cm"]
+    },
+    "1": {
+      "questionText": "Triangle Banner: A triangular banner has a base of 12 meters and a height of 5 meters. What is the area? (Area = 1/2 x b x h)",
+      "correctAnswer": "30 sq meters",
+      "options": [
+        "60 sq meters",
+        "17 sq meters",
+        "30 sq meters",
+        "120 sq meters"
+      ]
+    },
+    "2": {
+      "questionText": "Trapezoid Field: A small field is a trapezoid. Its parallel sides are 8 meters and 10 meters, and its height is 4 meters. What is the area?",
+      "correctAnswer": "36 sq meters",
+      "options": [
+        "36 sq meters",
+        "72 sq meters",
+        "22 sq meters",
+        "144 sq meters"
+      ]
+    },
+    "3": {
+      "questionText": "Missing Base: A parallelogram has an area of 70 sq cm. If its height is 7 cm, what is the length of its base?",
+      "correctAnswer": "10 cm",
+      "options": ["10 cm", "5 cm", "490 cm", "63 cm"]
+    },
+    "4": {
+      "questionText": "Missing Height: A triangle has an area of 50 sq cm and a base of 20 cm. What is the height of the triangle?",
+      "correctAnswer": "5 cm",
+      "options": ["5 cm", "2.5 cm", "10 cm", "50 cm"]
+    },
+    "5": {
+      "questionText": "A triangle has base 14 cm and height 6 cm. Area?",
+      "correctAnswer": "42 sq cm",
+      "options": ["42 sq cm", "84 sq cm", "28 sq cm", "21 sq cm"]
+    },
+    "6": {
+      "questionText": "A trapezoid with bases 5 m & 11 m, height 4 m. Area?",
+      "correctAnswer": "32 sq m",
+      "options": ["32 sq m", "64 sq m", "40 sq m", "20 sq m"]
+    },
+    "7": {
+      "questionText": "A parallelogram with base 18 cm and height 7 cm. Area?",
+      "correctAnswer": "126",
+      "options": ["25", "126", "108", "180"]
+    }
+  }
+}

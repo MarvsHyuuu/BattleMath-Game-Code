@@ -1,0 +1,170 @@
+================================================================================
+QUICK REFERENCE - STARS-FIRST LEADERBOARD RANKING
+================================================================================
+
+WHAT CHANGED?
+The leaderboard now uses STARS as the primary ranking metric (not time).
+
+OLD BEHAVIOR:
+- Faster time always replaces slower time
+- Didn't consider stars at all
+- Players could downgrade their score
+
+NEW BEHAVIOR:
+- More stars ALWAYS replaces fewer stars (regardless of time)
+- Same stars? Then faster time wins
+- Players keep their best scores
+
+================================================================================
+DECISION TREE
+================================================================================
+
+When a player submits a new score:
+
+    Is this player already on leaderboard?
+    │
+    ├─ NO → Add them to leaderboard ✓
+    │
+    └─ YES → Compare scores
+       │
+       ├─ New stars > Old stars?
+       │  └─ YES → REPLACE with new score ✓
+       │
+       ├─ Same stars?
+       │  ├─ New time < Old time?
+       │  │  └─ YES → REPLACE with new score ✓
+       │  └─ ELSE → KEEP old score
+       │
+       └─ New stars < Old stars?
+          └─ KEEP old score (existing is better)
+
+================================================================================
+CONCRETE EXAMPLES
+================================================================================
+
+Example 1: Stars Win
+Old: 3 stars, 25 seconds
+New: 2 stars, 20 seconds
+Result: KEEP old (3 > 2) 🏆
+
+Example 2: Time Wins (Stars Tied)
+Old: 2 stars, 25 seconds
+New: 2 stars, 20 seconds
+Result: REPLACE with new (20 < 25) ⚡
+
+Example 3: Both Worse
+Old: 3 stars, 20 seconds
+New: 2 stars, 25 seconds
+Result: KEEP old (both worse) ✓
+
+Example 4: First Entry
+No existing score
+New: 2 stars, 30 seconds
+Result: ADD to leaderboard 🎯
+
+================================================================================
+WHERE TO FIND IT
+================================================================================
+
+Documentation:
+📄 SCORE_RANKING_LOGIC.txt - Full specification
+📄 IMPLEMENTATION_SUMMARY.txt - Implementation details
+📄 QUICK_REFERENCE.txt - This file
+
+Code:
+💻 Assets/FirebaseLeaderboardHelper.cs
+   - Line ~220: SubmitScoreViaREST() comparison logic
+   - Line ~1510: GetPlayerStarsForLevel() helper method
+
+================================================================================
+TECHNICAL DETAILS
+================================================================================
+
+DATABASE STRUCTURE:
+leaderboards/stage{X}/{levelId}/
+├─ "0": {"playerName": "J. Smith", "time": 15.5, "rank": 1, "date": "..."}
+├─ "1": {"playerName": "M. Johnson", "time": 22.3, "rank": 2, "date": "..."}
+└─ ...
+
+user_progress/{username}/{levelId}/
+└─ {"stars": 3, "lastUpdated": "..."}
+
+COMPARISON HAPPENS HERE:
+1. Read leaderboard from Firebase
+2. Find player's existing entry
+3. Get their existing stars from user_progress
+4. Compare new stars vs old stars
+5. If better: Update leaderboard
+6. If worse/equal: Keep existing
+7. Sort by stars DESC, then time ASC
+8. Keep top 10 only
+9. Write back to Firebase
+
+================================================================================
+FAQ
+================================================================================
+
+Q: What if I beat my best time but with fewer stars?
+A: Your old score stays. Stars > Time always.
+
+Q: What if I had 2 stars in 25s and now I have 2 stars in 20s?
+A: Your new score (20s) replaces the old one. Same stars, so time is tiebreaker.
+
+Q: Does this apply to all levels?
+A: Yes - lvl1 through lvl20, all boss levels, time trial mode.
+
+Q: What about offline play?
+A: Scores are queued locally and compared when syncing online.
+
+Q: Can I downgrade my score on purpose?
+A: No - the system always keeps your best score.
+
+Q: Will my old leaderboard entries be affected?
+A: No - only new submissions use the stars-first logic.
+
+================================================================================
+TESTING
+================================================================================
+
+To test the new logic:
+
+1. Complete a level and get 3 stars in 30 seconds
+2. Complete same level again and get 2 stars in 20 seconds
+3. Check leaderboard - should show 3 stars, 30 seconds (not the new score)
+4. Complete same level again and get 3 stars in 25 seconds
+5. Check leaderboard - should show 3 stars, 25 seconds (faster time, same stars)
+
+Expected Console Output:
+✓ New score better: 3 stars > 2 stars
+(This means your 3★ beat the 2★)
+
+ℹ Existing score kept: 3 stars / 30s is better than 2 stars / 20s
+(This confirms the system chose the 3★ entry)
+
+================================================================================
+RELATED CHANGES
+================================================================================
+
+✅ lvl1mech.cs - Uses new SubmitScoreWithProgress()
+✅ lvl2mech.cs - Uses new SubmitScoreWithProgress()
+✅ All other levels - Will use new logic automatically
+✅ FirebaseAuthManager.cs - Full name validation (separate feature)
+✅ Full name display - Abbreviated in leaderboards
+
+================================================================================
+SUPPORT & DEBUGGING
+================================================================================
+
+Check Console for:
+[Leaderboard] ✓ New score better: ... → Score was updated
+[Leaderboard] ℹ Existing score kept: ... → Score was NOT updated
+[Leaderboard] Retrieved stars for ... → System loaded stars successfully
+
+If issues:
+1. Check PlayerPrefs has stars saved (from level completion)
+2. Verify Firebase user_progress path structure
+3. Check auth token is valid (Firebase rules)
+4. See FIREBASE_DEBUGGING_ROADMAP.md for more help
+
+================================================================================
+EOF

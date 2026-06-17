@@ -1,0 +1,58 @@
+apply plugin: 'com.android.library'
+
+android {
+    compileSdkVersion **APIVERSION**
+    buildToolsVersion "34.0.0"
+
+    namespace "com.unity3d.player"
+    ndkPath "**NDKPATH**"
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+
+    defaultConfig {
+        minSdkVersion **MINSDKVERSION**
+        multiDexEnabled true
+        ndk {
+            abiFilters **ABIFILTERS**
+        }
+        consumerProguardFiles 'proguard-unity.txt'**USER_PROGUARD**
+    }
+
+    lintOptions {
+        abortOnError false
+    }
+
+    aaptOptions {
+        noCompress = **BUILTIN_NOCOMPRESS** + unityStreamingAssets.tokenize(', ')
+        ignoreAssetsPattern = "!.svn:!.git:!.ds_store:!*.scc:!CVS:!thumbs.db:!picasa.ini:!*~"
+    }
+
+    // Use packagingOptions (ensure the 'O' is capitalized)
+    packagingOptions {
+        excludes += ['META-INF/DEPENDENCIES']
+        resources {
+            excludes += '/lib/arm64-v8a/*'
+            excludes += '/lib/armeabi/*'
+            excludes += '/lib/mips/*'
+            excludes += '/lib/mips64/*'
+            excludes += '/lib/x86/*'
+            excludes += '/lib/x86_64/*'
+        }
+    }
+}
+**IL_CPP_BUILD_SETUP**
+**SOURCE_BUILD_SETUP**
+**EXTERNAL_SOURCES**
+
+dependencies {
+    implementation files('libs/unity-classes.jar')
+    implementation 'androidx.multidex:multidex:2.0.1'
+    
+    // Firebase support - using Unity's Firebase plugin
+    if (project.findProject(':FirebaseApp.androidlib') != null) {
+        implementation project(':FirebaseApp.androidlib')
+    }
+}

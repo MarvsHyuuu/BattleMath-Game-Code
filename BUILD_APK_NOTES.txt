@@ -1,0 +1,42 @@
+BUILD INSTRUCTIONS FOR ANDROID APK
+
+To build the APK with the latest changes:
+
+1. Open Unity Editor
+2. Go to File > Build Settings
+3. Select Android platform
+4. Ensure the following settings:
+   - API Level: 31 or higher (matches our AndroidManifest)
+   - Build App Bundle (Google Play) or Build APK as needed
+   - Make sure to select "Release" build or "Development" for debugging
+
+5. Click Build or Build and Run
+
+6. Once built, install on Redmi device and test:
+   - Play a level
+   - Submit a score
+   - Wait for Firebase save (watch logcat for: "[Leaderboard] ✅ Leaderboard saved")
+   - Navigate to leaderboard screen
+   - Check if leaderboard loads and displays results
+
+7. Capture logcat output while doing this:
+   - adb logcat | grep -E "Firebase|Leaderboard"
+
+DEBUGGING LOGGING ADDED:
+- FirebaseManager.cs: ReadDataAsync() now logs JSON response length and first 200 chars
+- FirebaseManager.cs: ParseJson() logs format detection (object/array/primitive)
+- FirebaseManager.cs: ParseJsonObject() logs each key parsed
+- FirebaseLeaderboardHelper.cs: GetLeaderboard() already has extensive logging
+
+Expected Log Output When Leaderboard Loads:
+[Firebase] Reading from leaderboards/lvl2
+[Firebase] ReadDataAsync success for leaderboards/lvl2. JSON length: XXXX...
+[Firebase] ParseJson called with: {"0": {"name":"...", "time":...}}
+[Firebase] Detected object format {...}
+[Firebase] ParseJsonObject completed: X keys parsed
+[Leaderboard] GetLeaderboard read callback - snapshot.Exists=True
+[Leaderboard] Snapshot value type: Dictionary`2
+[Leaderboard] Dictionary found with X entries
+[Leaderboard] Loaded X entries from lvl2
+
+If you see "snapshot.Exists=false" or "Snapshot value type: System.Object (null)", then Firebase is not returning data.

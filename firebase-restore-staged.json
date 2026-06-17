@@ -1,0 +1,965 @@
+{
+  "stage1": {
+    "lvl1_version": "1",
+    "lvl1": {
+      "0": {
+        "questionText": "The Morning Alarm: Your class starts at 7:30 AM. How do you write this time using the 24-hour clock?",
+        "correctAnswer": "07:30",
+        "options": ["07:30", "19:30", "7300", "17:30"]
+      },
+      "1": {
+        "questionText": "Movie Night: The movie starts at 20:15 on the 24-hour clock. What time is this using AM/PM?",
+        "correctAnswer": "8:15 PM",
+        "options": ["8:15 AM", "10:15 PM", "8:15 PM", "7:15 PM"]
+      },
+      "2": {
+        "questionText": "Late Lunch: You finished eating lunch at 1:45 PM. What is this time in 24-hour format?",
+        "correctAnswer": "13:45",
+        "options": ["01:45", "13:45", "11:45", "14:45"]
+      },
+      "3": {
+        "questionText": "Midnight Call: Your online class starts right at 00:00. What is this time in 12-hour format?",
+        "correctAnswer": "12:00 AM",
+        "options": ["12:00 PM", "12:00 AM", "11:59 PM", "1:00 AM"]
+      },
+      "4": {
+        "questionText": "Time Jump: If the time is 11:59 PM, what will the time be in two minutes?",
+        "correctAnswer": "12:01 AM",
+        "options": ["12:01 PM", "12:01 AM", "00:01", "1:01 AM"]
+      },
+      "5": {
+        "questionText": "The train leaves at 14:20. What is this in 12-hour format?",
+        "correctAnswer": "2:20 PM",
+        "options": ["2:20 PM", "4:20 AM", "12:20 PM", "12:20 AM"]
+      },
+      "6": {
+        "questionText": "It is 9:50 PM right now. What will the time be after 30 minutes?",
+        "correctAnswer": "10:20 PM",
+        "options": ["10:10 PM", "10:20 PM", "9:20 PM", "9:10 PM"]
+      },
+      "7": {
+        "questionText": "What is 6:45 PM in 24-hour format?",
+        "correctAnswer": "18:45",
+        "options": ["06:45", "16:45", "18:45", "19:45"]
+      }
+    },
+    "lvl2_version": "1",
+    "lvl2": {
+      "0": {
+        "questionText": "GMDAS Code 1: Solve: 10 - 2 x 3.",
+        "correctAnswer": "4",
+        "options": ["24", "4", "8", "1"]
+      },
+      "1": {
+        "questionText": "GMDAS Code 2: Solve: 15 / (3 + 2).",
+        "correctAnswer": "3",
+        "options": ["3", "5", "8", "25"]
+      },
+      "2": {
+        "questionText": "GMDAS Code 3: Solve: 4 x 5 - 20 / 4.",
+        "correctAnswer": "15",
+        "options": ["0", "1", "15", "16"]
+      },
+      "3": {
+        "questionText": "GMDAS Code 4: Solve: 7 + (10 - 5) x 2.",
+        "correctAnswer": "17",
+        "options": ["17", "24", "10", "12"]
+      },
+      "4": {
+        "questionText": "GMDAS Code 5: Solve: 20 / 5 x 2 + 1.",
+        "correctAnswer": "9",
+        "options": ["1", "9", "10", "12"]
+      },
+      "5": {
+        "questionText": "GMDAS Code 6: Solve: 18 ÷ 3 + 4 × 2",
+        "correctAnswer": "14",
+        "options": ["10", "14", "16", "12"]
+      },
+      "6": {
+        "questionText": "GMDAS Code 7: Solve: (25 − 5) ÷ 5",
+        "correctAnswer": "4",
+        "options": ["1", "4", "5", "2"]
+      },
+      "7": {
+        "questionText": "GMDAS Code 8: Solve: 30 ÷ (2 × 3)",
+        "correctAnswer": "5",
+        "options": ["5", "6", "10", "8"]
+      }
+    },
+    "lvl3_version": "1",
+    "lvl3": {
+      "0": {
+        "questionText": "Pizza Share: You have 2/3 of a pizza. You want to share 1/2 of that with a friend. What fraction of the whole pizza does your friend get?",
+        "correctAnswer": "1/3",
+        "options": ["1/3", "3/5", "2/6", "1/6"]
+      },
+      "1": {
+        "questionText": "Juice Recipe: A recipe needs 3/4 cup of orange juice. You want to triple (multiply by 3) the recipe. How much juice do you need?",
+        "correctAnswer": "2 1/4 cups",
+        "options": ["2 1/4 cups", "3 3/4 cups", "9/12 cups", "1 1/2 cups"]
+      },
+      "2": {
+        "questionText": "The Block: A wooden block is 5/6 meter long. If you cut off 1/5 of its length, how long is the piece you cut off?",
+        "correctAnswer": "1/6 meter",
+        "options": ["1/6 meter", "6/30 meter", "4/30 meter", "1/30 meter"]
+      },
+      "3": {
+        "questionText": "Area of a Card: A rectangular card has a width of 3/5 cm and a length of 5 cm. What is its area?",
+        "correctAnswer": "3 sq cm",
+        "options": ["3 sq cm", "25 sq cm", "15/25 sq cm", "4 sq cm"]
+      },
+      "4": {
+        "questionText": "Simplify: What is 2/5 x 5/8 in simplest form?",
+        "correctAnswer": "1/4",
+        "options": ["10/40", "1/4", "2/8", "7/13"]
+      },
+      "5": {
+        "questionText": "2/3 × 3/4 = ?",
+        "correctAnswer": "1/2",
+        "options": ["1/2", "2/4", "3/8", "6/12"]
+      },
+      "6": {
+        "questionText": "You drink 2/5L per day for 3 days. How much total?",
+        "correctAnswer": "6/5L",
+        "options": ["6/5L", "3/5L", "2/15L", "1/3L"]
+      },
+      "7": {
+        "questionText": "What is 4/5 × 1/2?",
+        "correctAnswer": "2/5",
+        "options": ["2/5", "4/10", "1/5", "3/5"]
+      }
+    },
+    "lvl4_version": "1",
+    "lvl4": {
+      "0": {
+        "questionText": "Parallelogram Flag: A flag is shaped like a parallelogram. Its base is 15 cm and its height is 10 cm. What is the area? (Area = base x height)",
+        "correctAnswer": "150 sq cm",
+        "options": ["25 sq cm", "50 sq cm", "150 sq cm", "1500 sq cm"]
+      },
+      "1": {
+        "questionText": "Triangle Banner: A triangular banner has a base of 12 meters and a height of 5 meters. What is the area? (Area = 1/2 x b x h)",
+        "correctAnswer": "30 sq meters",
+        "options": [
+          "60 sq meters",
+          "17 sq meters",
+          "30 sq meters",
+          "120 sq meters"
+        ]
+      },
+      "2": {
+        "questionText": "Trapezoid Field: A small field is a trapezoid. Its parallel sides are 8 meters and 10 meters, and its height is 4 meters. What is the area?",
+        "correctAnswer": "36 sq meters",
+        "options": [
+          "36 sq meters",
+          "72 sq meters",
+          "22 sq meters",
+          "144 sq meters"
+        ]
+      },
+      "3": {
+        "questionText": "Missing Base: A parallelogram has an area of 70 sq cm. If its height is 7 cm, what is the length of its base?",
+        "correctAnswer": "10 cm",
+        "options": ["10 cm", "5 cm", "490 cm", "63 cm"]
+      },
+      "4": {
+        "questionText": "Missing Height: A triangle has an area of 50 sq cm and a base of 20 cm. What is the height of the triangle?",
+        "correctAnswer": "5 cm",
+        "options": ["5 cm", "2.5 cm", "10 cm", "50 cm"]
+      },
+      "5": {
+        "questionText": "A triangle has base 14 cm and height 6 cm. Area?",
+        "correctAnswer": "42 sq cm",
+        "options": ["42 sq cm", "84 sq cm", "28 sq cm", "21 sq cm"]
+      },
+      "6": {
+        "questionText": "A trapezoid with bases 5 m & 11 m, height 4 m. Area?",
+        "correctAnswer": "32 sq m",
+        "options": ["32 sq m", "64 sq m", "40 sq m", "20 sq m"]
+      },
+      "7": {
+        "questionText": "A parallelogram with base 18 cm and height 7 cm. Area?",
+        "correctAnswer": "126",
+        "options": ["25", "126", "108", "180"]
+      }
+    },
+    "lvl5_version": "1",
+    "lvl5": {
+      "0": {
+        "questionText": "Survey Results: In a survey, 12 students like basketball, 8 like soccer, and 5 like volleyball. What is the total number of students surveyed?",
+        "correctAnswer": "25",
+        "options": ["25", "20", "12", "5"]
+      },
+      "1": {
+        "questionText": "Bar Graph: A bar graph shows 15 apples, 10 bananas, and 5 oranges. Which fruit is the least popular?",
+        "correctAnswer": "Oranges",
+        "options": ["Apples", "Bananas", "Oranges", "All are equal"]
+      },
+      "2": {
+        "questionText": "Pictograph: If each symbol represents 2 students and there are 6 symbols for 'Books', how many students chose 'Books'?",
+        "correctAnswer": "12",
+        "options": ["6", "12", "2", "8"]
+      },
+      "3": {
+        "questionText": "Pie Graph: A pie graph shows 1/2 of the circle shaded for 'Math'. What percent does this represent?",
+        "correctAnswer": "50%",
+        "options": ["25%", "75%", "50%", "100%"]
+      },
+      "4": {
+        "questionText": "Line Graph: A line graph shows a temperature increase from 20°C to 30°C over 5 hours. What is the total increase?",
+        "correctAnswer": "10°C",
+        "options": ["5°C", "10°C", "20°C", "30°C"]
+      },
+      "5": {
+        "questionText": "Mean: The scores are 6, 8, 10, and 6. What is the mean?",
+        "correctAnswer": "7.5",
+        "options": ["6", "7.5", "8", "10"]
+      },
+      "6": {
+        "questionText": "Median: Find the median of 3, 7, 9, 11, 13.",
+        "correctAnswer": "9",
+        "options": ["7", "9", "9", "11"]
+      },
+      "7": {
+        "questionText": "Mode: What is the mode of 2, 4, 4, 6, 8?",
+        "correctAnswer": "4",
+        "options": ["2", "4", "6", "8"]
+      }
+    }
+  },
+  "stage2": {
+    "lvl6_version": "1",
+    "lvl6": {
+      "0": {
+        "questionText": "Place Value Power-Up: In the number 15.342, which digit is in the hundredths place?",
+        "correctAnswer": "4",
+        "options": ["1", "3", "4", "2"]
+      },
+      "1": {
+        "questionText": "The Value Detector: What is the value of the digit 7 in 6.075?",
+        "correctAnswer": "Seven hundredths",
+        "options": [
+          "Seven tenths",
+          "Seven hundredths",
+          "Seven thousandths",
+          "Seventy"
+        ]
+      },
+      "2": {
+        "questionText": "The Number Split: In the expanded form of 2.509, what number represents the value of the digit 9?",
+        "correctAnswer": "0.009",
+        "options": ["9/10", "0.09", "0.009", "90"]
+      },
+      "3": {
+        "questionText": "Decimal Builder: What is the decimal form of two and twenty-one thousandths?",
+        "correctAnswer": "2.021",
+        "options": ["2.210", "2.21", "2.021", "2.0021"]
+      },
+      "4": {
+        "questionText": "The Biggest Decimal: Which of the following decimals is the largest?",
+        "correctAnswer": "0.999",
+        "options": ["0.9", "0.09", "0.999", "0.901"]
+      },
+      "5": {
+        "questionText": "Place Spotter: What place is the digit 3 in the number 8.304?",
+        "correctAnswer": "Tenths",
+        "options": ["Tenths", "Hundredths", "Thousandths", "Ones"]
+      },
+      "6": {
+        "questionText": "Write It Right: How do you write \"four and five tenths\" in decimal form?",
+        "correctAnswer": "4.5",
+        "options": ["4.05", "4.5", "4.005", "45.0"]
+      },
+      "7": {
+        "questionText": "Compare Time: Which is smaller? 0.45 or 0.405?",
+        "correctAnswer": "0.405",
+        "options": ["0.45", "0.405", "They are equal", "Cannot be compared"]
+      }
+    },
+    "lvl7_version": "1",
+    "lvl7": {
+      "0": {
+        "questionText": "Power of Ten 1: 0.06 × 10",
+        "correctAnswer": "0.6",
+        "options": ["0.006", "0.6", "6.0", "60"]
+      },
+      "1": {
+        "questionText": "Power of Ten 2: 25 × 100",
+        "correctAnswer": "2,500",
+        "options": ["250", "2,500", "25,000", "2.5"]
+      },
+      "2": {
+        "questionText": "Mixed Power: 0.5 × 100",
+        "correctAnswer": "50",
+        "options": ["5", "50", "500", "0.005"]
+      },
+      "3": {
+        "questionText": "Shrinking Potion 1: 45.6 ÷ 10",
+        "correctAnswer": "4.56",
+        "options": ["456", "4.56", "0.456", "4.6"]
+      },
+      "4": {
+        "questionText": "Decimal + Fraction: 0.5 + 1/4",
+        "correctAnswer": "3/4",
+        "options": ["3/4", "0.7", "5/4", "0.29"]
+      },
+      "5": {
+        "questionText": "Power Jump: 3.2 × 1000",
+        "correctAnswer": "3200",
+        "options": ["32", "320", "3200", "3.2"]
+      },
+      "6": {
+        "questionText": "Power Drop: 9.8 ÷ 100",
+        "correctAnswer": "0.098",
+        "options": ["0.098", "0.98", "9.8", "0.0098"]
+      },
+      "7": {
+        "questionText": "Multiply the Snack Weight: 0.24 kg × 10",
+        "correctAnswer": "2.4",
+        "options": ["2.4", "0.024", "0.24", "24"]
+      }
+    },
+    "lvl8_version": "1",
+    "lvl8": {
+      "0": {
+        "questionText": "Estimation Challenge: Round 1.8 & 3.1 then add.",
+        "correctAnswer": "5",
+        "options": ["4", "5", "4.9", "6"]
+      },
+      "1": {
+        "questionText": "Money Rounding: ₱49.95 rounded to nearest Peso.",
+        "correctAnswer": "50",
+        "options": ["49", "50", "49.9", "45"]
+      },
+      "2": {
+        "questionText": "Mix Master: 1.5 + 3.25 = ?",
+        "correctAnswer": "4.75",
+        "options": ["4.75", "4.3", "4.8", "4.2"]
+      },
+      "3": {
+        "questionText": "Fuel Gauge: 10.5 – 3.2 = ?",
+        "correctAnswer": "7.3",
+        "options": ["7.7", "7.3", "7.33", "6.3"]
+      },
+      "4": {
+        "questionText": "Weight Difference: 4.2 – 1.55 = ?",
+        "correctAnswer": "2.65",
+        "options": ["2.65", "3.65", "5.75", "3.35"]
+      },
+      "5": {
+        "questionText": "Quick Add: What is 0.75 + 0.25?",
+        "correctAnswer": "1.0",
+        "options": ["0.1", "1.0", "0.5", "0.9"]
+      },
+      "6": {
+        "questionText": "Grocery Cut: 12.8 − 0.6 = ?",
+        "correctAnswer": "12.2",
+        "options": ["12.2", "12.1", "13.2", "12.0"]
+      },
+      "7": {
+        "questionText": "Estimate Cost: Round 8.6 + 3.4 then add.",
+        "correctAnswer": "12",
+        "options": ["10", "12", "13", "15"]
+      }
+    },
+    "lvl9_version": "1",
+    "lvl9": {
+      "0": {
+        "questionText": "Estimation Challenge: Round 1.8 & 3.1 then add.",
+        "correctAnswer": "5",
+        "options": ["4", "5", "4.9", "6"]
+      },
+      "1": {
+        "questionText": "Money Rounding: ₱49.95 rounded to nearest Peso.",
+        "correctAnswer": "50",
+        "options": ["49", "50", "49.9", "45"]
+      },
+      "2": {
+        "questionText": "Mix Master: 1.5 + 3.25 = ?",
+        "correctAnswer": "4.75",
+        "options": ["4.75", "4.3", "4.8", "4.2"]
+      },
+      "3": {
+        "questionText": "Fuel Gauge: 10.5 – 3.2 = ?",
+        "correctAnswer": "7.3",
+        "options": ["7.7", "7.3", "7.33", "6.3"]
+      },
+      "4": {
+        "questionText": "Weight Difference: 4.2 – 1.55 = ?",
+        "correctAnswer": "2.65",
+        "options": ["2.65", "3.65", "5.75", "3.35"]
+      },
+      "5": {
+        "questionText": "Quick Add: What is 0.75 + 0.25?",
+        "correctAnswer": "1.0",
+        "options": ["0.1", "1.0", "0.5", "0.9"]
+      },
+      "6": {
+        "questionText": "Grocery Cut: 12.8 − 0.6 = ?",
+        "correctAnswer": "12.2",
+        "options": ["12.2", "12.1", "13.2", "12.0"]
+      },
+      "7": {
+        "questionText": "Estimate Cost: Round 8.6 + 3.4 then add.",
+        "correctAnswer": "12",
+        "options": ["10", "12", "13", "15"]
+      }
+    },
+    "lvl10_version": "1",
+    "lvl10": {
+      "0": {
+        "questionText": "Two-Step LCM: Light A = 8s, Light B = 12s → Sync?",
+        "correctAnswer": "24",
+        "options": ["4", "16", "24", "48"]
+      },
+      "1": {
+        "questionText": "Two-Step GCF: 36 red, 48 blue → largest equal groups?",
+        "correctAnswer": "12",
+        "options": ["6", "12", "8", "18"]
+      },
+      "2": {
+        "questionText": "Multiple Purchases: 5 candies (0.50) + 2 waters (1.25)",
+        "correctAnswer": "5.00",
+        "options": ["3.75", "5.00", "4.75", "7.00"]
+      },
+      "3": {
+        "questionText": "Dividing Primes: 2 ÷ 3 rounded to nearest hundredth",
+        "correctAnswer": "0.67",
+        "options": ["0.6", "0.67", "1.5", "0.66"]
+      },
+      "4": {
+        "questionText": "Comparing Costs: Wall A is 8 sq m at P150/sq m. Wall B is 10 sq m at P100/sq m. Which wall costs more?",
+        "correctAnswer": "Wall A",
+        "options": [
+          "Wall A",
+          "Wall B",
+          "They cost the same",
+          "Wall B costs P500 more"
+        ]
+      },
+      "5": {
+        "questionText": "A wall is 12 m² and paint costs P120/m². Total cost?",
+        "correctAnswer": "P1,440",
+        "options": ["P1,200", "P1,440", "P960", "P2,000"]
+      },
+      "6": {
+        "questionText": "A runner travels at 8 km/h for 1.5 hours. Distance?",
+        "correctAnswer": "12 km",
+        "options": ["8 km", "10 km", "12 km", "6 km"]
+      },
+      "7": {
+        "questionText": "A garden is 12 sq m. Sandbox is 1/4 of area. How big?",
+        "correctAnswer": "3",
+        "options": ["3", "4", "6", "12"]
+      }
+    }
+  },
+  "stage3": {
+    "lvl11_version": "1",
+    "lvl11": {
+      "0": {
+        "questionText": "Polygon Classification: What do you call a closed figure with exactly five straight sides?",
+        "correctAnswer": "Pentagon",
+        "options": ["Quadrilateral", "Hexagon", "Pentagon", "Octagon"]
+      },
+      "1": {
+        "questionText": "Sides and Angles: How many angles does a hexagon have?",
+        "correctAnswer": "6",
+        "options": ["4", "5", "6", "8"]
+      },
+      "2": {
+        "questionText": "Regular Shapes: Which of these describes a regular polygon?",
+        "correctAnswer": "All sides and all angles are equal.",
+        "options": [
+          "All sides are different lengths.",
+          "All sides and all angles are equal.",
+          "It only has right angles.",
+          "It has exactly four sides."
+        ]
+      },
+      "3": {
+        "questionText": "Non-Polygon Check: Which of the following is NOT a polygon?",
+        "correctAnswer": "A circle",
+        "options": ["A square", "A triangle", "A circle", "A trapezoid"]
+      },
+      "4": {
+        "questionText": "Sum of Interior Angles: What is the total sum of the interior angles of a quadrilateral (e.g., a square)?",
+        "correctAnswer": "360°",
+        "options": ["90°", "180°", "360°", "720°"]
+      },
+      "5": {
+        "questionText": "Shape Sorting: Which of the following is a polygon with all sides equal and all angles equal?",
+        "correctAnswer": "Regular hexagon",
+        "options": [
+          "Scalene triangle",
+          "Rectangle",
+          "Regular hexagon",
+          "Trapezoid"
+        ]
+      },
+      "6": {
+        "questionText": "Spot the Polygon: Which shape counts as a polygon?",
+        "correctAnswer": "Star with straight sides",
+        "options": [
+          "Heart shape",
+          "Star with straight sides",
+          "Circle",
+          "Spiral"
+        ]
+      },
+      "7": {
+        "questionText": "Counting Corners: How many vertices does an octagon have?",
+        "correctAnswer": "8",
+        "options": ["6", "7", "8", "9"]
+      }
+    },
+    "lvl12_version": "1",
+    "lvl12": {
+      "0": {
+        "questionText": "Radius Finder: The distance across a circular table (the diameter) is 80 cm. What is the radius?",
+        "correctAnswer": "40 cm",
+        "options": ["160 cm", "40 cm", "80 cm", "20 cm"]
+      },
+      "1": {
+        "questionText": "Diameter Finder: The radius of a circular path is 15 meters. How long is the distance straight across the path (the diameter)?",
+        "correctAnswer": "30 meters",
+        "options": ["7.5 meters", "30 meters", "45 meters", "15 meters"]
+      },
+      "2": {
+        "questionText": "Circumference Code (Estimation): If the diameter of a wheel is 10 cm, about how long is the circumference? (Use π ≈ 3)",
+        "correctAnswer": "30 cm",
+        "options": ["10 cm", "30 cm", "50 cm", "100 cm"]
+      },
+      "3": {
+        "questionText": "Area of a Circle (Estimation): A circular rug has a radius of 2 meters. Estimate the area of the rug. (Area = π r^2, use π ≈ 3)",
+        "correctAnswer": "12 sq meters",
+        "options": [
+          "6 sq meters",
+          "12 sq meters",
+          "4 sq meters",
+          "36 sq meters"
+        ]
+      },
+      "4": {
+        "questionText": "Center Point: Which part of a circle is the line segment from the center to any point on the boundary?",
+        "correctAnswer": "Radius",
+        "options": ["Diameter", "Arc", "Chord", "Radius"]
+      },
+      "5": {
+        "questionText": "Half the Distance: A circle has a diameter of 18 cm. What is its radius?",
+        "correctAnswer": "9 cm",
+        "options": ["6 cm", "9 cm", "12 cm", "18 cm"]
+      },
+      "6": {
+        "questionText": "Curvy Distance: A circle has a radius of 3 cm. Estimate its circumference using π ≈ 3.",
+        "correctAnswer": "18 cm",
+        "options": ["9 cm", "12 cm", "18 cm", "27 cm"]
+      },
+      "7": {
+        "questionText": "Flat Area: A circle has a diameter of 10 cm. Estimate its area (π ≈ 3).",
+        "correctAnswer": "50 sq cm",
+        "options": ["25 sq cm", "50 sq cm", "75 sq cm", "100 sq cm"]
+      }
+    },
+    "lvl13_version": "1",
+    "lvl13": {
+      "0": {
+        "questionText": "Comparing Area: You have a square with a side of 4 cm and a rectangle with a length of 5 cm and a width of 3 cm. Which has the greater area?",
+        "correctAnswer": "The square (16 sq cm)",
+        "options": [
+          "The square (16 sq cm)",
+          "The rectangle (15 sq cm)",
+          "They are the same",
+          "Cannot be determined"
+        ]
+      },
+      "1": {
+        "questionText": "Missing Side: The perimeter of an equilateral triangle is 24 cm. How long is one side?",
+        "correctAnswer": "8 cm",
+        "options": ["8 cm", "12 cm", "6 cm", "4 cm"]
+      },
+      "2": {
+        "questionText": "Area of a Trapezoid: A trapezoid has bases of 6 m and 4 m, and a height of 3 m. What is its area?",
+        "correctAnswer": "15 sq m",
+        "options": ["18 sq m", "30 sq m", "15 sq m", "12 sq m"]
+      },
+      "3": {
+        "questionText": "Missing Height: A parallelogram has a base of 10 cm and an area of 50 sq cm. What is its height?",
+        "correctAnswer": "5 cm",
+        "options": ["5 cm", "10 cm", "500 cm", "40 cm"]
+      },
+      "4": {
+        "questionText": "Triangle Area: A triangle has a base of 8 cm and a height of 5 cm. What is its area?",
+        "correctAnswer": "20 sq cm",
+        "options": ["40 sq cm", "20 sq cm", "13 sq cm", "26 sq cm"]
+      },
+      "5": {
+        "questionText": "Rectangular Riddle: A rectangle has a perimeter of 30 cm. If its length is 10 cm, what is the width?",
+        "correctAnswer": "5 cm",
+        "options": ["2 cm", "5 cm", "10 cm", "30 cm"]
+      },
+      "6": {
+        "questionText": "Triangle Detective: A triangle has a base of 12 cm and an area of 48 sq cm. What is its height?",
+        "correctAnswer": "8 cm",
+        "options": ["4 cm", "6 cm", "8 cm", "12 cm"]
+      },
+      "7": {
+        "questionText": "Parallelogram Area: A parallelogram has a base of 9 cm and a height of 6 cm. What is its area?",
+        "correctAnswer": "54 sq cm",
+        "options": ["15 sq cm", "27 sq cm", "45 sq cm", "54 sq cm"]
+      }
+    },
+    "lvl14_version": "1",
+    "lvl14": {
+      "0": {
+        "questionText": "Centimeters to Meters: A ribbon is 350 centimeters long. How long is this in meters?",
+        "correctAnswer": "3.5 meters",
+        "options": ["3.5 meters", "35 meters", "0.35 meters", "3500 meters"]
+      },
+      "1": {
+        "questionText": "Kilograms to Grams: A bag of sugar weighs 2.5 kilograms. How many grams is this?",
+        "correctAnswer": "2,500 grams",
+        "options": ["250 grams", "25 grams", "2,500 grams", "25,000 grams"]
+      },
+      "2": {
+        "questionText": "Liters to Milliliters: A bottle contains 0.75 liters of water. How many milliliters is this?",
+        "correctAnswer": "750 mL",
+        "options": ["75 mL", "750 mL", "7500 mL", "75,000 mL"]
+      },
+      "3": {
+        "questionText": "Mixed Units: How many total centimeters are in 1 meter and 40 centimeters?",
+        "correctAnswer": "140 cm",
+        "options": ["14 cm", "104 cm", "140 cm", "1400 cm"]
+      },
+      "4": {
+        "questionText": "Largest Length: Which of these lengths is the longest?",
+        "correctAnswer": "5 meters",
+        "options": ["50 cm", "0.6 meters", "5 meters", "5,000 mm"]
+      },
+      "5": {
+        "questionText": "Meters to Centimeters: How many centimeters are in 2.4 meters?",
+        "correctAnswer": "240 cm",
+        "options": ["24 cm", "240 cm", "2,400 cm", "0.24 cm"]
+      },
+      "6": {
+        "questionText": "Grams to Kilograms: Convert 850 grams to kilograms.",
+        "correctAnswer": "0.85 kg",
+        "options": ["0.085 kg", "0.85 kg", "8.5 kg", "85 kg"]
+      },
+      "7": {
+        "questionText": "Milliliters to Liters: Convert 3,000 mL to liters.",
+        "correctAnswer": "3 L",
+        "options": ["0.3 L", "3 L", "30 L", "300 L"]
+      }
+    },
+    "lvl15_version": "1",
+    "lvl15": {
+      "0": {
+        "questionText": "Basic Volume: Find the volume of a rectangular prism with a length of 5 m, a width of 2 m, and a height of 3 m.",
+        "correctAnswer": "30 m^3",
+        "options": ["10 m^3", "30 m^3", "20 m^3", "25 m^3"]
+      },
+      "1": {
+        "questionText": "Missing Dimension: A rectangular box has a volume of 80 cm^3. If its length is 8 cm and its width is 2 cm, what is its height?",
+        "correctAnswer": "5 cm",
+        "options": ["4 cm", "5 cm", "10 cm", "2 cm"]
+      },
+      "2": {
+        "questionText": "Cube Volume: A small cube has a side length of 4 cm. What is its volume?",
+        "correctAnswer": "64 cm^3",
+        "options": ["16 cm^3", "32 cm^3", "48 cm^3", "64 cm^3"]
+      },
+      "3": {
+        "questionText": "Doubling the Volume: If you double the length, width, and height of a cube, how many times greater is the new volume compared to the original?",
+        "correctAnswer": "8 times",
+        "options": ["2 times", "4 times", "6 times", "8 times"]
+      },
+      "4": {
+        "questionText": "Finding Base Area: A container has a volume of 120 cm^3 and a height of 6 cm. What is the area of its base?",
+        "correctAnswer": "20 cm^2",
+        "options": ["20 cm^2", "720 cm^2", "126 cm^2", "10 cm^2"]
+      },
+      "5": {
+        "questionText": "Stacking Cubes: A cube has edges of 6 cm. What is its volume?",
+        "correctAnswer": "216",
+        "options": ["36", "72", "216", "144"]
+      },
+      "6": {
+        "questionText": "Find the Width: A prism has a volume of 200 cm³ and a base area of 25 cm². What is its height?",
+        "correctAnswer": "10",
+        "options": ["4", "5", "8", "10"]
+      },
+      "7": {
+        "questionText": "Scaling Up: If each dimension of a prism is tripled, how many times bigger is the volume?",
+        "correctAnswer": "27",
+        "options": ["3", "6", "9", "27"]
+      }
+    }
+  },
+  "stage4": {
+    "lvl16_version": "1",
+    "lvl16": {
+      "0": {
+        "questionText": "Bar Graph Reading: A bar graph shows the favorite fruits of students. If the count for 'Mango' is 15, and the count for 'Banana' is 10, how many more students like Mango than Banana?",
+        "correctAnswer": "5",
+        "options": ["5", "10", "25", "15"]
+      },
+      "1": {
+        "questionText": "Pictograph Interpretation: A pictograph uses one symbol to represent 4 students. If the row for 'Apple' shows 3 such symbols, how many students chose Apple?",
+        "correctAnswer": "12",
+        "options": ["3", "4", "7", "12"]
+      },
+      "2": {
+        "questionText": "Pie Graph Basic: A circle graph (pie graph) is divided into four equal sectors. What percent does each sector represent?",
+        "correctAnswer": "25%",
+        "options": ["50%", "25%", "10%", "100%"]
+      },
+      "3": {
+        "questionText": "Choosing the Best Graph: To clearly show how the temperature changed over 10 hours, which type of graph is best?",
+        "correctAnswer": "Line Graph",
+        "options": ["Bar Graph", "Line Graph", "Pie Graph", "Pictograph"]
+      },
+      "4": {
+        "questionText": "Frequency Calculation: A data set recorded 5 instances of 'Cat' and 2 instances of 'Dog.' What is the total frequency recorded?",
+        "correctAnswer": "7",
+        "options": ["5", "7", "2", "10"]
+      },
+      "5": {
+        "questionText": "Mean (Average) Score: A student scored 8, 9, 7, and 10 on four quizzes. What is the mean (average) score?",
+        "correctAnswer": "8.5",
+        "options": ["8", "9", "8.5", "7.5"]
+      },
+      "6": {
+        "questionText": "Median (Middle Value): Find the median of the following set of ages: 12, 15, 11, 13, 14.",
+        "correctAnswer": "13",
+        "options": ["11", "12", "13", "15"]
+      },
+      "7": {
+        "questionText": "Mode (Most Frequent): What is the mode of the following shoe sizes: 5, 6, 6, 7, 7, 7, 8?",
+        "correctAnswer": "7",
+        "options": ["5", "6", "7", "8"]
+      }
+    },
+    "lvl17_version": "1",
+    "lvl17": {
+      "0": {
+        "questionText": "Range (Spread of Data): The highest temperature recorded was 35℃ and the lowest was 20℃. What is the range of temperatures?",
+        "correctAnswer": "15℃",
+        "options": ["55℃", "15℃", "20℃", "35℃"]
+      },
+      "1": {
+        "questionText": "Creating a Pie Graph: A survey found that 1/4 of students walk to school. What angle should the sector for 'walking' be in a pie graph?",
+        "correctAnswer": "90°",
+        "options": ["45°", "90°", "180°", "360°"]
+      },
+      "2": {
+        "questionText": "Total from Percent: If 50% of 200 people prefer chicken, how many people prefer chicken?",
+        "correctAnswer": "100",
+        "options": ["50", "100", "150", "200"]
+      },
+      "3": {
+        "questionText": "Data Table to Graph: If a table shows 25 books sold in January and 30 books sold in February, how should the bars compare in a bar graph?",
+        "correctAnswer": "February's bar is 5 units taller.",
+        "options": [
+          "January's bar is taller.",
+          "February's bar is 5 units taller.",
+          "The bars are the same height.",
+          "January's bar is 5 units taller."
+        ]
+      },
+      "4": {
+        "questionText": "Money & Average: Three items cost ₱10.00, ₱15.00, and ₱20.00. What is the average cost of the items?",
+        "correctAnswer": "₱15.00",
+        "options": ["₱15.00", "₱12.00", "₱45.00", "₱10.00"]
+      },
+      "5": {
+        "questionText": "Basic Probability: What is the probability of picking a King from a standard 52-card deck? (There are 4 Kings)",
+        "correctAnswer": "4/52",
+        "options": ["4/52", "1/4", "4/13", "52/4"]
+      },
+      "6": {
+        "questionText": "Coin Toss: What is the probability of flipping a coin and getting 'Tails'?",
+        "correctAnswer": "1/2",
+        "options": ["0", "1/2", "1/4", "1"]
+      },
+      "7": {
+        "questionText": "Dice Roll: A standard six-sided die is rolled. What is the probability of rolling a '3'?",
+        "correctAnswer": "1/6",
+        "options": ["3/6", "1/6", "1/3", "6/6"]
+      }
+    },
+    "lvl18_version": "1",
+    "lvl18": {
+      "0": {
+        "questionText": "Survey Results: In a survey, 12 students like basketball, 8 like soccer, and 5 like volleyball. What is the total number of students surveyed?",
+        "correctAnswer": "25",
+        "options": ["25", "20", "12", "5"]
+      },
+      "1": {
+        "questionText": "Bar Graph: A bar graph shows 15 apples, 10 bananas, and 5 oranges. Which fruit is the least popular?",
+        "correctAnswer": "Oranges",
+        "options": ["Apples", "Bananas", "Oranges", "All are equal"]
+      },
+      "2": {
+        "questionText": "Pictograph: If each symbol represents 2 students and there are 6 symbols for 'Books', how many students chose 'Books'?",
+        "correctAnswer": "12",
+        "options": ["6", "12", "2", "8"]
+      },
+      "3": {
+        "questionText": "Pie Graph: A pie graph shows 1/2 of the circle shaded for 'Math'. What percent does this represent?",
+        "correctAnswer": "50%",
+        "options": ["25%", "75%", "50%", "100%"]
+      },
+      "4": {
+        "questionText": "Line Graph: A line graph shows a temperature increase from 20°C to 30°C over 5 hours. What is the total increase?",
+        "correctAnswer": "10°C",
+        "options": ["5°C", "10°C", "20°C", "30°C"]
+      },
+      "5": {
+        "questionText": "Mean: The scores are 6, 8, 10, and 6. What is the mean?",
+        "correctAnswer": "7.5",
+        "options": ["6", "7.5", "8", "10"]
+      },
+      "6": {
+        "questionText": "Median: Find the median of 3, 7, 9, 11, 13.",
+        "correctAnswer": "9",
+        "options": ["7", "9", "9", "11"]
+      },
+      "7": {
+        "questionText": "Mode: What is the mode of 2, 4, 4, 6, 8?",
+        "correctAnswer": "4",
+        "options": ["2", "4", "6", "8"]
+      }
+    },
+    "lvl19_version": "1",
+    "lvl19": {
+      "0": {
+        "questionText": "Discount Calculation: A pair of shoes costs ₱500.00. There is a 10% discount. How much is the discount amount?",
+        "correctAnswer": "B",
+        "options": ["A. ₱10.00", "B. ₱50.00", "C. ₱100.00", "D. ₱450.00"]
+      },
+      "1": {
+        "questionText": "Final Price: A toy costs ₱250.00. With a 20% discount, what is the final price?",
+        "correctAnswer": "C",
+        "options": ["A. ₱20.00", "B. ₱50.00", "C. ₱200.00", "D. ₱230.00"]
+      },
+      "2": {
+        "questionText": "Simple Interest (Basic): You deposit ₱1,000.00 in a bank with a 5% simple interest rate per year. How much interest do you earn after 1 year?",
+        "correctAnswer": "B",
+        "options": ["A. ₱5.00", "B. ₱50.00", "C. ₱100.00", "D. ₱1,050.00"]
+      },
+      "3": {
+        "questionText": "Commission: A salesman earns 5% commission on a ₱20,000.00 sale. How much commission does he earn?",
+        "correctAnswer": "B",
+        "options": [
+          "A. ₱500.00",
+          "B. ₱1,000.00",
+          "C. ₱2,000.00",
+          "D. ₱10,000.00"
+        ]
+      },
+      "4": {
+        "questionText": "Budgeting: If 30% of your ₱100.00 weekly allowance is spent on snacks, how much is spent on snacks?",
+        "correctAnswer": "B",
+        "options": ["A. ₱3.00", "B. ₱30.00", "C. ₱70.00", "D. ₱10.00"]
+      },
+      "5": {
+        "questionText": "Total Cost with Tax: A grocery bill is ₱400.00. There is a 12% Value-Added Tax (VAT). What is the total VAT amount added to the bill?",
+        "correctAnswer": "C",
+        "options": ["A. ₱12.00", "B. ₱40.00", "C. ₱48.00", "D. ₱448.00"]
+      },
+      "6": {
+        "questionText": "Total Cost with Tax (Final): Using the previous question, what is the final total bill after the 12% VAT is added?",
+        "correctAnswer": "C",
+        "options": ["A. ₱412.00", "B. ₱440.00", "C. ₱448.00", "D. ₱400.12"]
+      },
+      "7": {
+        "questionText": "Simple Interest (Two Years): You invest ₱500.00 at 4% simple interest per year. How much total interest do you earn after 2 years?",
+        "correctAnswer": "A",
+        "options": ["A. ₱40.00", "B. ₱20.00", "C. ₱520.00", "D. ₱80.00"]
+      }
+    },
+    "lvl20_version": "1",
+    "lvl20": {
+      "0": {
+        "questionText": "Comparing Data: In a line graph, the point for Monday is at 8 and the point for Friday is at 12. What is the difference in value between Friday and Monday?",
+        "correctAnswer": "4",
+        "options": ["4", "20", "8", "12"]
+      },
+      "1": {
+        "questionText": "Finding the Total: A data set shows the following counts: Red = 10, Blue = 5, Yellow = 15. What is the total number counted?",
+        "correctAnswer": "30",
+        "options": ["20", "25", "30", "35"]
+      },
+      "2": {
+        "questionText": "Impossible Event: What is the probability of rolling an 8 on a standard six-sided die?",
+        "correctAnswer": "0",
+        "options": ["1/8", "1/6", "1", "0"]
+      },
+      "3": {
+        "questionText": "Certain Event: What is the probability of rolling a number less than 7 on a standard six-sided die?",
+        "correctAnswer": "1",
+        "options": ["1/6", "6/7", "1", "0"]
+      },
+      "4": {
+        "questionText": "Total Possible Outcomes: If you flip a coin and roll a die, what is the total number of possible combinations?",
+        "correctAnswer": "12",
+        "options": ["2", "6", "8", "12"]
+      },
+      "5": {
+        "questionText": "Converting Probability: If the probability of winning is 0.25, what is this expressed as a percentage?",
+        "correctAnswer": "25%",
+        "options": ["2.5%", "25%", "50%", "75%"]
+      },
+      "6": {
+        "questionText": "Ratio and Sharing: Two friends share ₱100.00 in a 2:3 ratio. How much does the friend with the smaller share (2 parts) receive?",
+        "correctAnswer": "₱40.00",
+        "options": ["₱20.00", "₱40.00", "₱50.00", "₱60.00"]
+      },
+      "7": {
+        "questionText": "Expense Budget (Pie Graph): In a family budget, the sector for 'Rent' in a pie graph is 180°. What percentage of the budget is spent on Rent?",
+        "correctAnswer": "50%",
+        "options": ["25%", "50%", "75%", "180%"]
+      },
+      "8": {
+        "questionText": "Multi-Step Data: The average height of 4 students is 140 cm. If a fifth student (150 cm) joins the group, what is the new average height of the 5 students?",
+        "correctAnswer": "142 cm",
+        "options": ["140 cm", "142 cm", "145 cm", "150 cm"]
+      },
+      "9": {
+        "questionText": "Probability & Cost: A raffle ticket costs ₱10.00. There are 100 tickets sold. What is the probability of winning the single prize?",
+        "correctAnswer": "0.01",
+        "options": ["10%", "0.01", "1/10", "1/1000"]
+      },
+      "10": {
+        "questionText": "Double Discount: A bag costs ₱1,000.00. You get a 10% discount, and then an additional 10% off the discounted price. What is the final price?",
+        "correctAnswer": "₱810.00",
+        "options": ["₱800.00", "₱810.00", "₱900.00", "₱890.00"]
+      },
+      "11": {
+        "questionText": "Pie Graph Calculation: A survey total is 40 people. If the 'Swimming' sector angle is 90°, how many people chose Swimming?",
+        "correctAnswer": "10 people",
+        "options": ["10 people", "20 people", "4 people", "30 people"]
+      },
+      "12": {
+        "questionText": "Complex Mean: The total score of 5 players is 450 points. A new player joins and the average score drops to 70 points. What was the score of the new player?",
+        "correctAnswer": "30 points",
+        "options": ["10 points", "20 points", "30 points", "40 points"]
+      },
+      "13": {
+        "questionText": "Percentage Increase: A vendor bought mangoes for ₱50.00 per kilo and sold them for ₱75.00 per kilo. What is the percentage profit (increase)?",
+        "correctAnswer": "50%",
+        "options": ["25%", "50%", "75%", "150%"]
+      },
+      "14": {
+        "questionText": "Probability of Success: A basketball player has a 2/5 probability of making a free throw. If he attempts 10 free throws, how many would you expect him to make?",
+        "correctAnswer": "4",
+        "options": ["2", "4", "5", "10"]
+      },
+      "15": {
+        "questionText": "Total Interest/Amount: You put ₱2,000.00 into a bank at 3% simple interest for 5 years. What is the total amount of money you will have after 5 years?",
+        "correctAnswer": "₱2,300.00",
+        "options": ["₱300.00", "₱2,300.00", "₱2,150.00", "₱2,060.00"]
+      }
+    }
+  }
+}

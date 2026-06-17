@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "725950248244",
+    "firebase_url": "https://battlemath-ed6b5-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "battlemath-ed6b5",
+    "storage_bucket": "battlemath-ed6b5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:725950248244:android:f0881806cd9b5fcdb66161",
+        "android_client_info": {
+          "package_name": "com.PSUGameDev.Battlemath"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAn4bILK9QI6XhrJKSAe69Xm3B9Eg0Kbls"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:725950248244:android:aaf2379fc4bc432eb66161",
+        "android_client_info": {
+          "package_name": "devpsu.battlemath"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAn4bILK9QI6XhrJKSAe69Xm3B9Eg0Kbls"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

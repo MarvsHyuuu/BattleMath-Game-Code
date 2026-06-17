@@ -1,0 +1,815 @@
+================================================================================
+                      BATTLEMATH - COMPLETE DATA STRUCTURE
+                              Documentation
+================================================================================
+
+⚠️  IMPORTANT: Update this file whenever changes are made to:
+    - Firebase database structure
+    - PlayerPrefs keys
+    - Game mechanics
+    - Star/Achievement systems
+    - Level/Stage structure
+    - Any new features added
+
+See section: "HOW TO UPDATE THIS DOCUMENTATION" below
+
+================================================================================
+                        HOW TO UPDATE THIS DOCUMENTATION
+================================================================================
+
+WHEN TO UPDATE:
+
+1. Adding New Firebase Paths
+   → Update section "1. FIREBASE REALTIME DATABASE STRUCTURE"
+   → Update section "8. COMPLETE FIREBASE PATHS REFERENCE"
+   → Add to CHANGE LOG below
+
+2. Adding/Removing PlayerPrefs Keys
+   → Update section "2. PLAYERPREFS LOCAL STORAGE KEYS"
+   → Update key count in "9. SUMMARY STATISTICS"
+   → Add to CHANGE LOG
+
+3. Changing Level/Stage Structure
+   → Update section "3. GAME MECHANICS & ARCHITECTURE" subsection A
+   → Update "9. SUMMARY STATISTICS"
+   → Add to CHANGE LOG
+
+4. Modifying Star/Achievement System
+   → Update section "4. STARS & PROGRESS SYSTEM"
+   → Update section "5. ACHIEVEMENTS SYSTEM"
+   → Add to CHANGE LOG
+
+5. Adding New Features
+   → Create new section for feature
+   → Reference in TABLE OF CONTENTS
+   → Update affected sections
+   → Add to CHANGE LOG
+
+HOW TO UPDATE:
+
+1. Open GAME_DATA_STRUCTURE.txt
+2. Find relevant section (use TABLE OF CONTENTS)
+3. Update the information
+4. Update "Last Updated" date at bottom
+5. Add entry to CHANGE LOG section below
+6. Save and commit
+
+---
+
+================================================================================
+                              CHANGE LOG
+================================================================================
+
+Version 1.0 - December 24, 2025
+- Initial documentation created
+- Documented all Firebase paths
+- Documented all PlayerPrefs keys (50+)
+- Documented achievements system (5 achievements)
+- Documented leaderboard system
+- Documented player progress manager
+- Documented account migration path
+- Added synchronization flow diagrams
+
+[FUTURE UPDATES WILL BE LISTED HERE]
+
+---
+
+================================================================================
+TABLE OF CONTENTS:
+1. Firebase Realtime Database Structure
+2. PlayerPrefs Local Storage Keys
+3. Game Mechanics & Architecture
+4. Stars & Progress System
+5. Achievements System
+6. Leaderboard System
+7. User Accounts (Future Implementation)
+
+================================================================================
+1. FIREBASE REALTIME DATABASE STRUCTURE
+================================================================================
+
+ROOT STRUCTURE:
+├── questions/
+├── user_results/
+├── user_progress/
+└── leaderboards/ (legacy, can be deprecated)
+
+---
+
+A. QUESTIONS DATABASE
+Path: /questions/stage{N}/lvl{N}
+
+Structure:
+{
+  "stage1": {
+    "lvl1": {
+      "lvl1_version": "1",
+      "0": {
+        "questionText": "The Morning Alarm: Your class starts at 7:30 AM...",
+        "correctAnswer": "07:30",
+        "options": ["07:30", "19:30", "7300", "17:30"]
+      },
+      "1": { ... },
+      ...
+    },
+    "lvl2": { ... },
+    ...
+  },
+  "stage2": { ... },
+  "stage3": { ... },
+  "stage4": { ... }
+}
+
+Total Levels: 20 (5 per stage)
+Total Stages: 4
+
+---
+
+B. USER RESULTS DATABASE (Single Source of Truth for Leaderboard)
+Path: /user_results/{playerName}/{stage}{levelId}/
+
+Structure:
+{
+  "user_results": {
+    "Player_1234567890": {
+      "stage1": {
+        "lvl1": {
+          "best_time": {"value": 145.5},
+          "attempt_1": {
+            "time": 201.3,
+            "date": "2025-12-24T10:30:00Z"
+          },
+          "attempt_2": {
+            "time": 145.5,
+            "date": "2025-12-24T11:15:00Z"
+          }
+        },
+        "lvl2": { ... },
+        "lvl3": { ... },
+        "lvl4": { ... },
+        "lvl5": { ... }
+      },
+      "stage2": { ... },
+      "stage3": { ... },
+      "stage4": { ... }
+    },
+    "Player_9876543210": { ... },
+    ...
+  }
+}
+
+Key Fields:
+- best_time: Fastest completion time for level
+- attempt_N: Individual attempt tracking (for analytics)
+- date: ISO 8601 timestamp of completion
+
+---
+
+C. USER PROGRESS DATABASE (Stars & Completion Tracking)
+Path: /user_progress/{playerName}/
+
+Complete Structure:
+{
+  "user_progress": {
+    "Player_Name_1": {
+      // SECTION 1: Stars for Each Level
+      "stage1": {
+        "lvl1": {
+          "stars": 3,
+          "lastUpdated": "2025-12-24T10:30:00Z"
+        },
+        "lvl2": {
+          "stars": 2,
+          "lastUpdated": "2025-12-24T10:35:00Z"
+        },
+        ...
+      },
+      "stage2": { ... },
+      "stage3": { ... },
+      "stage4": { ... },
+      
+      // SECTION 2: Level Completion Tracking
+      "completion": {
+        "levels": {
+          "lvl1": {
+            "levelId": "lvl1",
+            "completed": true,
+            "stars": 3,
+            "completedAt": "2025-12-24T10:30:00Z",
+            "stage": 1
+          },
+          "lvl2": {
+            "levelId": "lvl2",
+            "completed": true,
+            "stars": 2,
+            "completedAt": "2025-12-24T10:35:00Z",
+            "stage": 1
+          },
+          ...
+        },
+        
+        // SECTION 3: Stage Completion Tracking
+        "stages": {
+          "stage1": {
+            "stage": 1,
+            "completed": true,
+            "totalStars": 15,
+            "maxStars": 15,
+            "completedAt": "2025-12-24T11:45:00Z"
+          },
+          "stage2": {
+            "stage": 2,
+            "completed": true,
+            "totalStars": 14,
+            "maxStars": 15,
+            "completedAt": "2025-12-24T13:20:00Z"
+          },
+          ...
+        }
+      }
+    },
+    "Player_Name_2": { ... },
+    ...
+  }
+}
+
+Star Ranges:
+- 0: Not completed
+- 1: Completed with 2+ damage taken
+- 2: Completed with 1 damage taken
+- 3: Completed with 0 damage taken (perfect)
+
+---
+
+================================================================================
+2. PLAYERPREFS LOCAL STORAGE KEYS
+================================================================================
+
+All keys are stored locally in PlayerPrefs for offline support and quick access.
+
+A. PLAYER INFORMATION
+Key: "PlayerName"
+Value: String (player nickname)
+Example: "Player_123456789"
+
+---
+
+B. STARS EARNED (Per Level)
+Key: "Stage{N}_Stars"
+Value: Integer (0-3)
+Examples:
+- "Stage1_Stars" → 3
+- "Stage2_Stars" → 2
+- "Stage3_Stars" → 0 (not completed)
+- ...
+- "Stage20_Stars" → 1
+
+Total Keys: 20 (one for each level)
+
+---
+
+C. LEVEL UNLOCKING
+Key: "Unlocked_B{N}"
+Value: Integer (0 = locked, 1 = unlocked)
+Examples:
+- "Unlocked_B1" → 1 (always unlocked)
+- "Unlocked_B2" → 1 (can unlock after B1 complete)
+- "Unlocked_B3" → 0 (locked)
+- ...
+- "Unlocked_B20" → 0
+
+Total Keys: 20 (one per level)
+
+---
+
+D. STAGE UNLOCKING
+Key: "Unlocked_Stage{N}"
+Value: Integer (0 = locked, 1 = unlocked)
+Examples:
+- "Unlocked_Stage1" → 1 (always unlocked)
+- "Unlocked_Stage2" → 1 (unlock after Stage1 complete)
+- "Unlocked_Stage3" → 0 (locked)
+- "Unlocked_Stage4" → 0
+
+Total Keys: 4
+
+---
+
+E. ACHIEVEMENT TRACKING
+Key: "Achievement_{achievementId}"
+Value: Integer (0 = not unlocked, 1 = unlocked)
+Examples:
+- "Achievement_lvl1_complete" → 1
+- "Achievement_stage1_complete" → 1
+- "Achievement_stage2_complete" → 0
+- "Achievement_game_complete" → 0
+
+Achievement IDs Generated:
+- stage1_complete (15 stars in stage 1)
+- stage2_complete (15 stars in stage 2)
+- stage3_complete (15 stars in stage 3)
+- stage4_complete (15 stars in stage 4)
+- game_complete (60 stars in entire game)
+
+---
+
+F. LEADERBOARD DATA (Local Cache)
+Key: "LeaderboardName_Lvl{N}_{index}"
+Value: String (player name)
+Example: "LeaderboardName_Lvl1_0" → "Player_123"
+
+Key: "LeaderboardTime_Lvl{N}_{index}"
+Value: Float (time in seconds)
+Example: "LeaderboardTime_Lvl1_0" → 145.5
+
+Total Keys per Level: 20 (10 names + 10 times)
+Total Levels: 20
+Total Leaderboard Keys: 400
+
+---
+
+G. QUESTION CACHING
+Key: "CachedQuestions_Stage{N}_Lvl{N}"
+Value: JSON String (serialized question array)
+Example: "CachedQuestions_Stage1_Lvl1" → "[{questionText: "...", ...}]"
+
+Key: "CachedQuestionsVersion_Stage{N}_Lvl{N}"
+Value: String (version number)
+Example: "CachedQuestionsVersion_Stage1_Lvl1" → "1"
+
+---
+
+================================================================================
+3. GAME MECHANICS & ARCHITECTURE
+================================================================================
+
+A. LEVEL STRUCTURE
+
+Total Levels: 20
+Total Stages: 4
+Levels per Stage: 5
+
+Stage 1: B1-B5 (lvl1-lvl5)
+Stage 2: B6-B10 (lvl6-lvl10)
+Stage 3: B11-B15 (lvl11-lvl15)
+Stage 4: B16-B20 (lvl16-lvl20)
+
+Each Level:
+- 60 second timer per question
+- 3 questions total
+- 3 enemy health (3 hits to defeat)
+- 3 player health (3 hits = game over)
+- Star system based on damage taken
+
+---
+
+B. HEALTH & DAMAGE SYSTEM
+
+Enemy Health:
+- Starts at 3
+- Decreases by 1 for correct answer
+- Win when enemy health = 0
+
+Player Health:
+- Starts at 3
+- Decreases by 1 for wrong answer
+- Game over when player health = 0
+
+---
+
+C. STAR SYSTEM
+
+Stars = 3 - Player Health Index (damage taken)
+
+Star Calculation:
+- Perfect: 0 damage taken → 3 stars
+- Good: 1 damage taken → 2 stars
+- Okay: 2 damage taken → 1 star
+- Failed: 3 damage taken → 0 stars
+
+---
+
+D. CAMERA SYSTEM
+
+Three Cameras per Level:
+- Main Camera: Default view
+- Player Attack Camera: Shows when player attacks (correct answer)
+- Enemy Attack Camera: Shows when enemy attacks (wrong answer)
+
+---
+
+E. AUDIO SYSTEM
+
+Audio Sources per Level:
+- playerSlashSource: Player attack sound
+- enemySlashSource: Enemy attack sound
+- playerDamagedSource: Player damage sound
+- enemyDamagedSource: Enemy damage sound
+- playerDeathSource: Player death sound
+- enemyDeathSource: Enemy death sound
+
+Configurable Offsets: Each sound can have timing offset (in seconds)
+
+---
+
+================================================================================
+4. STARS & PROGRESS SYSTEM
+================================================================================
+
+A. STAR EARNING LOGIC
+
+Formula: stars = 3 - playerHealthIndex
+
+playerHealthIndex tracks damage taken:
+- 0 damage → healthIndex = 0 → stars = 3 (perfect!)
+- 1 damage → healthIndex = 1 → stars = 2 (great!)
+- 2 damage → healthIndex = 2 → stars = 1 (good)
+- 3 damage → game over (no stars)
+
+---
+
+B. PROGRESS TRACKING
+
+All player progress is stored in PlayerProgressManager:
+
+PlayerProgress Object:
+{
+  "playerName": "Player_1234567890",
+  "totalStarsEarned": 45,        // Out of 60 max
+  "totalLevelsCompleted": 15,    // Out of 20 max
+  "totalStagesCompleted": 3,     // Out of 4 max
+  "completedLevels": [
+    "lvl1", "lvl2", "lvl3", "lvl4", "lvl5",  // Stage 1
+    "lvl6", "lvl7", "lvl8", "lvl9",          // Stage 2 (not all complete)
+    ...
+  ],
+  "completedStages": [1, 2, 3],  // Stages 1, 2, 3 complete
+  "levelStars": {
+    "lvl1": 3,
+    "lvl2": 3,
+    "lvl3": 3,
+    "lvl4": 3,
+    "lvl5": 3,
+    "lvl6": 3,
+    "lvl7": 3,
+    "lvl8": 3,
+    "lvl9": 2,   // Not all stars
+    ...
+  },
+  "lastProgressUpdate": "2025-12-24T14:30:00Z"
+}
+
+---
+
+C. LEVEL COMPLETION REQUIREMENTS
+
+Stage Completion:
+- Requires: All 5 levels in stage completed
+- Minimum: 1 star per level (15 total min)
+- Perfect: 3 stars per level (15 total max)
+
+Game Completion:
+- Requires: All 20 levels completed
+- Minimum: 60 stars
+- Perfect: 60 stars
+
+---
+
+================================================================================
+5. ACHIEVEMENTS SYSTEM
+================================================================================
+
+A. ACHIEVEMENT TYPES
+
+1. LevelComplete: All 3 stars in single level
+2. StageComplete: All 15 stars in stage (5 levels)
+3. GameComplete: All 60 stars in game (4 stages)
+4. CustomRequirement: Flexible star combinations
+
+---
+
+B. DEFAULT ACHIEVEMENTS GENERATED
+
+Achievement IDs:
+- "stage1_complete" → "Stage 1 Master" → 15 stars required
+- "stage2_complete" → "Stage 2 Master" → 15 stars required
+- "stage3_complete" → "Stage 3 Master" → 15 stars required
+- "stage4_complete" → "Stage 4 Master" → 15 stars required
+- "game_complete" → "Master of All" → 60 stars required
+
+---
+
+C. ACHIEVEMENT DATA STRUCTURE
+
+Achievement Object:
+{
+  "achievementId": "stage1_complete",
+  "displayName": "Stage 1 Master",
+  "description": "Earn all 15 stars in Stage 1",
+  "type": "StageComplete",
+  "requiredStars": 15,
+  "requiredLevels": ["lvl1", "lvl2", "lvl3", "lvl4", "lvl5"],
+  "unlockedUI": GameObject reference,
+  "unlockSound": AudioClip reference
+}
+
+---
+
+D. ACHIEVEMENT CHECKING FLOW
+
+1. Player completes level
+2. CheckAchievements() called
+3. AchievementManager.RefreshAchievements() triggered
+4. Load all player stars from Firebase
+5. Check each achievement requirement
+6. For met achievements:
+   ├─ Save state to PlayerPrefs
+   ├─ Show UI notification
+   ├─ Play unlock sound
+   └─ Trigger callback
+
+---
+
+================================================================================
+6. LEADERBOARD SYSTEM
+================================================================================
+
+A. LEADERBOARD DATA SOURCE
+
+Single Source of Truth: /user_results/{playerName}/
+
+Each player has ONE entry per level (their best time)
+Leaderboard built real-time from user_results
+No caching - always reflects latest data
+
+---
+
+B. LEADERBOARD ENTRY STRUCTURE
+
+LeaderboardEntry:
+{
+  "playerName": "Player_1234567890",
+  "time": 145.5,              // Time in seconds
+  "rank": 1,                  // Position in leaderboard (1-10)
+  "dateIso": "2025-12-24T10:30:00Z"  // Optional timestamp
+}
+
+---
+
+C. LEADERBOARD RETRIEVAL
+
+GetLeaderboard(levelId):
+1. Read all user_results
+2. Extract each player's best_time for levelId
+3. Sort by time (ascending - faster is better)
+4. Take top 10
+5. Assign ranks (1-10)
+6. Return List<LeaderboardEntry>
+
+---
+
+D. LEADERBOARD DISPLAY
+
+On level screen: 10 rows showing:
+- Rank (1-10)
+- Player Name
+- Time (HH:MM:SS format)
+
+Updates after every player completion
+
+---
+
+================================================================================
+7. USER ACCOUNTS (FUTURE IMPLEMENTATION)
+================================================================================
+
+CURRENT STATE: PlayerName stored in PlayerPrefs
+
+FUTURE STATE: Link to user accounts
+
+Migration Path:
+1. Keep existing playerName-based system
+2. Create accounts table:
+   /accounts/{accountId}/
+   {
+     "username": "john_doe",
+     "email": "john@example.com",
+     "linkedPlayerName": "Player_1234567890",
+     "createdAt": "2025-12-24T00:00:00Z",
+     "lastLogin": "2025-12-24T14:30:00Z"
+   }
+
+3. Link existing progress to account:
+   - All data already exists under playerName
+   - Point account to playerName
+   - On login, load all progress automatically
+
+4. Data remains unchanged:
+   - /user_results/{playerName}/* stays same
+   - /user_progress/{playerName}/* stays same
+   - Just add account mapping layer
+
+---
+
+================================================================================
+8. COMPLETE FIREBASE PATHS REFERENCE
+================================================================================
+
+QUESTIONS:
+- /questions/stage1/lvl1_version
+- /questions/stage1/lvl1/{index}
+- /questions/stage{N}/lvl{N}/{index}
+
+USER RESULTS:
+- /user_results/{playerName}/stage{N}/lvl{N}/best_time
+- /user_results/{playerName}/stage{N}/lvl{N}/attempt_{N}
+
+USER PROGRESS - STARS:
+- /user_progress/{playerName}/stage{N}/lvl{N}/stars
+- /user_progress/{playerName}/stage{N}/lvl{N}/lastUpdated
+
+USER PROGRESS - COMPLETION:
+- /user_progress/{playerName}/completion/levels/{levelId}
+- /user_progress/{playerName}/completion/stages/stage{N}
+
+---
+
+================================================================================
+9. SUMMARY STATISTICS
+================================================================================
+
+GAME SIZE:
+- Total Levels: 20
+- Total Stages: 4
+- Levels per Stage: 5
+- Questions per Level: 3
+- Total Questions in Game: 60+
+
+STAR SYSTEM:
+- Max Stars per Level: 3
+- Max Stars per Stage: 15
+- Max Stars in Game: 60
+
+PROGRESSION:
+- Achievements: 5 (4 stage + 1 game)
+- Leaderboard Slots: 10 per level
+- Difficulty Progression: Linear (levels 1-20)
+
+LOCAL STORAGE:
+- Player Data Keys: ~50+
+- Leaderboard Cache: 400 keys
+- Question Cache: 20 entries
+
+FIREBASE STORAGE:
+- Questions: ~60 entries
+- User Results: Unlimited (per player)
+- User Progress: Unlimited (per player)
+
+---
+
+================================================================================
+10. DATA SYNCHRONIZATION FLOW
+================================================================================
+
+OFFLINE → ONLINE:
+
+1. Player plays offline (works from PlayerPrefs)
+2. Level completes:
+   ├─ Save to PlayerPrefs
+   └─ Queue for Firebase sync
+
+3. When online detected:
+   ├─ FirebaseOfflineSyncManager detected
+   ├─ Send all queued scores to Firebase
+   ├─ Send all queued progress to Firebase
+   └─ Clear queue
+
+4. Next session:
+   ├─ Load from Firebase (has all data)
+   ├─ Sync to local PlayerPrefs
+   ├─ Player sees complete progress
+
+ONLINE → OFFLINE → DIFFERENT DEVICE → ONLINE:
+
+1. Device A: Complete levels, all saved to Firebase
+2. Device B: No local data
+3. Go offline on Device B
+4. Come online on Device B:
+   ├─ Load from Firebase
+   ├─ Restore to Device B's PlayerPrefs
+   ├─ Player sees full progress history
+
+---
+
+================================================================================
+                            END OF DOCUMENTATION
+================================================================================
+
+Last Updated: December 24, 2025
+Game Version: 1.0
+
+---
+
+================================================================================
+DEVELOPER NOTES: Code Files That Trigger Documentation Updates
+================================================================================
+
+When you modify these files, UPDATE THE DOCUMENTATION:
+
+1. FirebaseLeaderboardHelper.cs
+   IF CHANGED: Add/remove methods for data retrieval
+   UPDATE: Section "1. FIREBASE REALTIME DATABASE STRUCTURE"
+   UPDATE: Section "8. COMPLETE FIREBASE PATHS REFERENCE"
+
+2. PlayerProgressManager.cs
+   IF CHANGED: Modify PlayerProgress class structure
+   UPDATE: Section "4. STARS & PROGRESS SYSTEM" → subsection B
+   UPDATE: Section "3. GAME MECHANICS & ARCHITECTURE"
+
+3. AchievementManager.cs
+   IF CHANGED: Add/remove achievements or change requirements
+   UPDATE: Section "5. ACHIEVEMENTS SYSTEM" → subsection B
+   UPDATE: "9. SUMMARY STATISTICS"
+
+4. lvl1mech.cs (and all other level scripts)
+   IF CHANGED: Modify star calculation, health system, mechanics
+   UPDATE: Section "3. GAME MECHANICS & ARCHITECTURE"
+   UPDATE: Section "4. STARS & PROGRESS SYSTEM" → subsection A
+
+5. Any new Manager script (e.g., AccountManager.cs)
+   IF CREATED: New system for accounts, leaderboards, etc.
+   UPDATE: Add new section to TABLE OF CONTENTS
+   UPDATE: Create detailed section explaining system
+   UPDATE: Cross-reference in related sections
+
+6. develepercode.cs
+   IF CHANGED: Modify unlock logic for levels/stages
+   UPDATE: Section "2. PLAYERPREFS LOCAL STORAGE KEYS" → subsections C & D
+
+---
+
+UPDATE CHECKLIST:
+
+When making code changes:
+□ Update the relevant documentation section
+□ Update section references if paths changed
+□ Update CHANGE LOG with date and what changed
+□ Update "Last Updated" timestamp
+□ Verify all code examples in docs are still correct
+□ Check if any cross-references need updating
+□ Save and keep documentation in sync with code
+
+---
+
+EXAMPLE: How to Document a New Feature
+
+If you add a new achievement system:
+
+1. In AchievementManager.cs:
+   - Add new achievement class
+   
+2. In GAME_DATA_STRUCTURE.txt:
+   - Open file
+   - Find "5. ACHIEVEMENTS SYSTEM"
+   - Add achievement to "subsection B. DEFAULT ACHIEVEMENTS"
+   - Update count in "9. SUMMARY STATISTICS"
+   - Add entry to CHANGE LOG:
+     "- Added X achievement system (reason)"
+   - Update "Last Updated: [date]"
+   - Save file
+
+Example CHANGE LOG entry:
+"Version 1.1 - January 15, 2026
+ - Added time-based challenges achievement (lvl completion under 2 min)
+ - Added 1 new achievement to system (total now 6)
+ - Updated section 5.B with new achievement details"
+
+---
+
+IMPORTANT NOTES:
+
+1. This documentation is the SOURCE OF TRUTH
+   - Keep it accurate and up-to-date
+   - If code and docs disagree, update docs to match code
+   - Review docs when onboarding new team members
+
+2. Use consistent formatting
+   - Follow the template established in section 1
+   - Keep JSON-like structure for database examples
+   - Use clear subsections for organization
+
+3. Keep examples realistic
+   - Use actual data from your game
+   - Keep timestamps in ISO 8601 format
+   - Show real level/stage numbers
+
+4. Version control
+   - Commit documentation changes with code changes
+   - Reference documentation in commit messages
+   - Keep CHANGE LOG updated with each version
+
+---
+
+================================================================================
+                            END OF NOTES
+================================================================================
